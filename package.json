@@ -1,0 +1,54 @@
+{
+  "name": "cec-prompts",
+  "version": "1.0.0",
+  "description": "Zero-dependency local-first prompt compiler, pure-English brain-dump digester, live local skill/MCP/CLI tool planner, and 54-prompt library sibling to cec-harness.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Christian Ezekiel Carvajal",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Christian-Carvajal/cec-prompts.git"
+  },
+  "homepage": "https://github.com/Christian-Carvajal/cec-prompts#readme",
+  "bugs": {
+    "url": "https://github.com/Christian-Carvajal/cec-prompts/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "cec-prompts": "./bin/cec-prompts.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "prompts/",
+    "skills/",
+    "catalog.json",
+    "AGENTS.md",
+    "CASES.md",
+    "ATTRIBUTIONS.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/prompts.test.mjs",
+    "validate": "node bin/cec-prompts.mjs validate --json",
+    "scan": "node bin/cec-prompts.mjs scan --json",
+    "eval": "node bin/cec-prompts.mjs eval --json",
+    "env": "node bin/cec-prompts.mjs env --json",
+    "doctor": "node bin/cec-prompts.mjs doctor --json"
+  },
+  "dependencies": {},
+  "keywords": [
+    "ai-prompts",
+    "prompt-engineering",
+    "agent-harness",
+    "local-first",
+    "web-design",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "mcp"
+  ]
+}

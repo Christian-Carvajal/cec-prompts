@@ -1,0 +1,286 @@
+[
+  {
+    "id": "web-blank-slate-portfolio",
+    "input": "Build a clean, fast, accessible portfolio website from scratch for my chess engine that works well on mobile",
+    "expect_matched": "blank-slate-ui",
+    "expect_max_stages": 1,
+    "expect_phase_skills_include": [
+      "neo-reference-batch-capture",
+      "neo-brand-token-extract",
+      "diagram-design",
+      "motion-graphics",
+      "emil-design-eng",
+      "mobile-native",
+      "modern-web-guidance"
+    ]
+  },
+  {
+    "id": "web-blank-slate-landing",
+    "input": "Create a new landing page from scratch for a neighborhood robotics workshop",
+    "expect_matched": "blank-slate-ui",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "web-brain-dump-multi-stage",
+    "input": "Build a clean portfolio website from scratch for my chess engine Phina and my web apps, add smooth tab animations, check SEO and security headers before Netlify deploy, and never leak my school email",
+    "expect_matched": "blank-slate-ui",
+    "expect_chain_includes": ["blank-slate-ui", "motion", "launch-audit"],
+    "expect_constraints_include": ["never leak my school email"]
+  },
+  {
+    "id": "web-redesign-existing",
+    "input": "Redesign my existing website homepage because mobile visitors miss the signup button",
+    "expect_matched": "redesign",
+    "expect_max_stages": 1,
+    "expect_phase_skills_include": [
+      "neo-reference-batch-capture",
+      "neo-brand-token-extract",
+      "impeccable",
+      "diagram-design",
+      "motion-graphics",
+      "emil-design-eng",
+      "mobile-native",
+      "modern-web-guidance"
+    ]
+  },
+  {
+    "id": "web-negation-no-redesign-seo",
+    "input": "Don't redesign my site yet, just check SEO and security headers before Netlify deploy",
+    "expect_matched": "launch-audit",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "web-negation-no-redesign-qa",
+    "input": "Do not redesign the website yet, run a responsive QA pass to check mobile overflow and broken images",
+    "expect_matched": "responsive-qa",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "web-visual-review-critique",
+    "input": "Critique these desktop and mobile screenshots of my product page and review visual hierarchy",
+    "expect_matched": "visual-review",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "web-brand-tokens",
+    "input": "Extract live brand tokens, computed styles, colors, and fonts from our marketing site into DESIGN.md",
+    "expect_matched": "brand-tokens",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "web-design-system",
+    "input": "Extract a design system to unify six inconsistent buttons and shared components across two apps",
+    "expect_matched": "design-system",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "web-dashboard",
+    "input": "Design an operational admin dashboard with dense metrics tables and 15-minute refresh alerts",
+    "expect_matched": "dashboard",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "web-motion",
+    "input": "Direct an interaction sequence for our search drawer transitions when users rapidly open and cancel animations",
+    "expect_matched": "motion",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "web-accessibility",
+    "input": "Audit keyboard navigation, focus trap behavior, and WCAG accessibility on our multi-step enrollment form",
+    "expect_matched": "accessibility",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "web-design-research",
+    "input": "Research a visual direction by studying contrasting live reference sites for our cinema booking app",
+    "expect_matched": "design-research",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "web-portfolio-lab",
+    "input": "Build five distinct portfolios in a portfolio lab so I can compare five options side by side",
+    "expect_matched": "portfolio-lab",
+    "expect_max_stages": 1,
+    "expect_phase_skills_include": [
+      "neo-reference-batch-capture",
+      "neo-brand-token-extract",
+      "diagram-design",
+      "motion-graphics",
+      "emil-design-eng",
+      "mobile-native",
+      "modern-web-guidance"
+    ]
+  },
+  {
+    "id": "web-portfolio-drafts-multi",
+    "input": "provide me 3 drafts of the UI of our portfolio website",
+    "expect_matched": "portfolio-lab",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-debug-duplicate",
+    "input": "Debug a stubborn bug where a slow save retries and creates duplicate rows in our database",
+    "expect_matched": "debug",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-negation-not-dashboard-debug",
+    "input": "I am not building a dashboard, I just need to diagnose why our save endpoint creates duplicate records on retry",
+    "expect_matched": "debug",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-vertical-slice",
+    "input": "Build the first working feature as a complete vertical slice from UI to database",
+    "expect_matched": "vertical-slice",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-onboarding",
+    "input": "Help me understand this unfamiliar codebase and map how requests flow through the repo",
+    "expect_matched": "onboarding",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-migration",
+    "input": "Plan a zero-downtime database migration to rename a column and evolve our shared API contract",
+    "expect_matched": "migration",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-refactor",
+    "input": "Refactor this tangled payment module without changing behavior and reduce tech debt",
+    "expect_matched": "refactor",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-performance",
+    "input": "Find the real performance bottleneck causing a CPU spike and high latency on search queries",
+    "expect_matched": "performance",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-code-review",
+    "input": "Run a thorough code review on my pull request diff before merging to main",
+    "expect_matched": "code-review",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-test-plan",
+    "input": "Design a test plan and write regression tests for our checkout flow",
+    "expect_matched": "test-plan",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-security",
+    "input": "Run a security review of our API trust boundaries and check for auth bypass vulnerabilities",
+    "expect_matched": "security",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-release",
+    "input": "Prepare a release decision with rollout thresholds and a rollback plan before shipping v2",
+    "expect_matched": "release",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "eng-chain-scope-and-slice",
+    "input": "Cut scope for our MVP first release, then build the first working feature and write regression tests",
+    "expect_matched": "scope",
+    "expect_chain_includes": ["scope", "vertical-slice", "test-plan"]
+  },
+  {
+    "id": "product-discovery",
+    "input": "Stress test this product idea before building and validate our riskiest assumptions",
+    "expect_matched": "discovery",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "product-scope",
+    "input": "Help me cut scope and plan my app down to a useful first release MVP",
+    "expect_matched": "scope",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "product-compare",
+    "input": "Compare tools and help me choose between Supabase and Cloudflare D1 for this project",
+    "expect_matched": "compare",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "product-retro",
+    "input": "Run a blameless retrospective postmortem on what went wrong during yesterday's outage",
+    "expect_matched": "retro",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "product-handoff",
+    "input": "Prepare a clean project handoff with next steps so Codex can take over seamlessly",
+    "expect_matched": "handoff",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "product-resume",
+    "input": "Help me resume interrupted work and pick up where last session stopped",
+    "expect_matched": "resume",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "research-conflict",
+    "input": "Resolve conflicting sources where two adoption surveys report contradictory numbers",
+    "expect_matched": "conflict",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "data-dataset",
+    "input": "Audit this CSV dataset for missing values and data leakage before modeling",
+    "expect_matched": "dataset",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "data-spreadsheet",
+    "input": "Build an auditable budget spreadsheet with clean Excel formulas for monthly cashflow",
+    "expect_matched": "spreadsheet",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "writing-voice",
+    "input": "Edit my essay draft to remove AI slop without losing my voice",
+    "expect_matched": "voice",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "learning-defense",
+    "input": "Rehearse my thesis oral defense with hard panel questions",
+    "expect_matched": "defense",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "creative-game",
+    "input": "Prototype a distinctive Roblox game loop with a playable 60-second core mechanic",
+    "expect_matched": "game",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "ai-prompt-improve",
+    "input": "Rewrite my prompt and improve this system prompt against its actual goal",
+    "expect_matched": "prompt",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "tier1-skip-rename",
+    "input": "rename foo to bar in index.js",
+    "expect_matched": null
+  },
+  {
+    "id": "tier1-skip-qa",
+    "input": "what is a closure in javascript?",
+    "expect_matched": null
+  },
+  {
+    "id": "tier1-skip-typo",
+    "input": "fix the typo on line 12",
+    "expect_matched": null
+  }
+]
