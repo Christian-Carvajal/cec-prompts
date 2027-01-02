@@ -8,7 +8,7 @@
 
 ## 2. Compiling Pure English Safely
 - Always pipe multi-line or quote-heavy user requests via `--stdin` (PowerShell `@' ... '@ | cec-prompts enhance --stdin --bridge --json` or Bash stdin) to prevent shell quoting bugs.
-- Filter [catalog.json](catalog.json) or run `cec-prompts route` / `enhance` rather than loading all 54 prompt files into context.
+- Filter [catalog.json](catalog.json) or run `cec-prompts route` / `enhance` rather than loading all 55 prompt files into context.
 - For multi-idea brain dumps, `enhance` emits the **full compiled prompt for Stage 1** plus **compact 4-line cards for Stages 2..N**. Expand Stage 2..N with `cec-prompts show <id> --bridge` only when entering that stage.
 
 ## 3. Execution & Safety Rules

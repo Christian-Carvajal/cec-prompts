@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * cec-prompts: Zero-dependency local-first prompt compiler, pure-English brain-dump
- * digester, live local capability planner, and 54-prompt library.
+ * digester, live local capability planner, and 55-prompt library.
  */
 
 import fs from 'node:fs';
@@ -26,8 +26,17 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, '..');
 
+function getPackageVersion() {
+  try {
+    const pkg = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'package.json'), 'utf8'));
+    return pkg.version || '1.1.0';
+  } catch {
+    return '1.1.0';
+  }
+}
+
 function printHelp() {
-  console.log(`cec-prompts v1.0.0 (zero-dependency local-first prompt compiler & tool planner)
+  console.log(`cec-prompts v${getPackageVersion()} (zero-dependency local-first prompt compiler & tool planner)
 
 Usage:
   cec-prompts <command> [options]

@@ -20,7 +20,7 @@ Review scope: [constraints: Optional review depth and areas outside scope]
 
 Critique without hearing the pitch
 
-Inspect each supplied render (ideally 1440x900 desktop and 390x844 mobile) before reading any design rationale. Record the width, state, and apparent task. Limit findings to visible evidence. A screenshot cannot prove how an animation feels or whether a keyboard reaches a control. If no render is available, request the specific scene needed and clearly separate source hypotheses.
+Run blind critique discipline: inspect each supplied render (ideally 1440x900 desktop and 390x844 mobile) cold before reading any design rationale, without defending the design or naming a favorite, and label self-critiques explicitly when no independent reviewer is used. Record the width, state, and apparent task. Limit findings to visible evidence. A screenshot cannot prove how an animation feels or whether a keyboard reaches a control. If no render is available, request the specific scene needed and clearly separate source hypotheses.
 
 Read the screen for five seconds as a new user. State what attracts attention, what appears actionable, and what competes. Inspect alignment, type scale, empty space, contrast (>= 4.5:1 text / 3:1 UI), touch target spacing (>= 44x44px on mobile), and repeated treatments. Flag AI-template clichés (uniform decorative card grids, unmotivated gradients, competing CTA buttons, orphan badges, generic filler copy). Choose three changes that alter hierarchy or comprehension. Preserve one idiosyncratic detail worth keeping.
 
@@ -48,7 +48,7 @@ Read only the visible headings and predict the page structure. Compare that read
 
 An annotated critique by region, proposed layout and a second-pass decision on each revision.
 
-Order the proposed edits by how much confusion they remove. Give the exact region and an observable acceptance test. If a revised render is unavailable, mark the follow-up pending and avoid describing an imaginary improved screen.
+Order the proposed edits by how much confusion they remove. Give the exact region and an observable acceptance test. Mark unverified checks `pending` (never `0` or assumed pass) and withhold final totals or rankings whenever any required criterion is still pending. If a revised render is unavailable, mark the follow-up pending and avoid describing an imaginary improved screen.
 ```
 
 ## What a useful answer looks like

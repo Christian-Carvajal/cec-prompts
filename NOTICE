@@ -1,0 +1,14 @@
+cec-prompts
+Copyright (c) 2026 Christian Ezekiel Carvajal
+Repository: https://github.com/Christian-Carvajal/cec-prompts
+License: MIT
+
+This product includes original software authored by Christian Ezekiel Carvajal
+(zero-dependency Node.js 20+ ESM prompt compiler, brain-dump digester, intent
+router, multi-stage chain planner, zero-spawn live env-scanner, phased DMI skill
+bridge, private overlay engine, static security scanner, validator, routing evals,
+and original prompts).
+
+Downstream clones, forks, prompt packs, and adaptations must retain the root MIT
+LICENSE and this attribution notice alongside the upstream PromptWicket MIT notice
+in ATTRIBUTIONS.md.

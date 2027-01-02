@@ -22,7 +22,7 @@ Direct one meaningful transition
 
 Name the element the eye should follow. Decide which state change is instant, which may animate, and which must wait for data. If only a sketch is provided, use an isolated HTML example with synthetic data. Keep the surrounding interface stable so the effect can be judged on its own.
 
-Describe what the viewer should notice at each state change. Prototype a simple cut first. Add one signature effect only where it improves orientation. Specify trigger, duration, easing, cancellation, focus behavior, touch equivalent, and a `prefers-reduced-motion` equivalent. Prefer GPU-composited `transform` and `opacity` plus native View Transitions or Web Animations API until the effect genuinely requires another renderer.
+Describe what the viewer should notice at each state change. Prototype a simple cut first. Add one signature effect only where it improves orientation, picking from concrete role-based treatments rather than generic fade-ins: openings (`video text mask`, `image stack`, `kinetic headline`, `dithered transition`), exploration (`hover index`, `X-ray reveal`, `split comparison`, `slow 3D parallax`), personality (`cursor-aware illustrations`, `pixel creatures`, `ASCII animation`, `halftone shifts`), and route continuity (`editorial page turn`, `shared-image transition`, `section color shift`). Specify trigger, duration, easing, cancellation, focus behavior, touch equivalent, and a `prefers-reduced-motion` equivalent. Prefer GPU-composited `transform` and `opacity` plus native View Transitions or Web Animations API until the effect genuinely requires another renderer.
 
 1. Map transitions and focus
 
@@ -42,7 +42,7 @@ Compare a quick tap, repeated open-close-open, and dismissal during loading. Con
 
 5. Interrupt mid-frame
 
-Run a race between a new input and an old completion. Open, close halfway, reopen, and deliver the first response last. The current state owns focus, pending work, and visible data. Make completion handlers ignore obsolete work. Test cancellation when the page is hidden, the route changes, or the component unmounts.
+Run a race between a new input and an old completion. Open, close halfway, reopen, and deliver the first response last. Also test pressing Back mid-transition (including while assets are loading) and verify stale callbacks cancel cleanly while restoring the selected item, focus, and scroll position. The current state owns focus, pending work, and visible data. Make completion handlers ignore obsolete work. Test cancellation when the page is hidden, the route changes, or the component unmounts.
 
 Interrupt a transition while a completion callback is pending. With the Web Animations API, cancel a running animation, account for rejection of its current finished promise and handle only the expected cancellation. In another stack use its documented cancellation signal. Trigger a second transition before the old one settles. Verify that stale completion cannot move focus or commit old data, and that genuine errors still surface. Compare with the immediate cut on a slow device.
 

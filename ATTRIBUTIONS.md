@@ -1,6 +1,11 @@
-# Attributions
+# Authorship & Attributions
 
-`cec-prompts` is MIT-licensed. Its Node.js 20+ compiler, brain-dump digester, pure-English intent router, live local capability scanner (`env-scan`), skill bridge, private overlay engine, static security scanner, and 4 original web-design prompts (`blank-slate-ui`, `responsive-qa`, `brand-tokens`, `launch-audit`) are original works by Christian Ezekiel Carvajal.
+## Original Work by Christian Ezekiel Carvajal (MIT)
+
+`cec-prompts` is authored and maintained by Christian Ezekiel Carvajal ([@Christian-Carvajal](https://github.com/Christian-Carvajal)) under the MIT License (`Copyright (c) 2026 Christian Ezekiel Carvajal and cec-prompts contributors`, see `LICENSE`). Original components include:
+- The zero-dependency Node.js 20+ ESM CLI (`bin/cec-prompts.mjs`), pure-English brain-dump digester (`lib/digest.mjs`), negation-aware intent router (`lib/route.mjs`), multi-stage chain planner, zero-spawn live capability scanner (`lib/env-scan.mjs`), phased `[DMI]` skill bridge (`lib/bridge.mjs`), private local-first overlay engine, static security scanner (`lib/scan.mjs`), deterministic validator (`lib/validate.mjs`), frozen routing evals, and `install-skill` installer.
+- Original prompts: `blank-slate-ui`, `responsive-qa`, `brand-tokens`, `launch-audit`, and `video-production`.
+- Downstream clones, forks, or adaptations of `cec-prompts` must preserve the MIT copyright notice in `LICENSE` attributing Christian Ezekiel Carvajal alongside the upstream MIT notice below.
 
 ## Upstream Attribution: PromptWicket (MIT)
 

@@ -34,7 +34,7 @@ Define three visitor tasks before changing the design: finding a project, explai
 
 3. Research live work
 
-Begin with my references and inspect contrasting top-tier independent creator sites and galleries (`godly.website`, `awwwards.com`, `minimal.gallery`, `curated.design`) across information design, personality, motion, navigation, and storytelling. Scroll, hover, tap, navigate by keyboard, and inspect responsive behavior in a live browser before choosing visual directions. Record the direct URL, creator, interaction attempted, observed behavior, screenshot or evidence, principle to borrow, and one deliberate departure. Build original visual proof and implementations. A blocked or unavailable site or offline browser is an evidence gap; stop and report it rather than guessing interactions from search snippets.
+Begin with my references. For a broad brief inspect independent craft benchmarks (`Nicky Case`, `Maggie Appleton`, `Brittany Chiang`, `Emil Kowalski`, `Josh Comeau`, `Jhey Tompkins`, `Pamidor Studio`) and contrasting live galleries (`godly.website`, `awwwards.com`, `minimal.gallery`, `curated.design`, `SiteInspire`, `Land-book`, `Lapa Ninja`, `One Page Love`, `Codrops`, `GSAP Showcase`) across information design, personality, motion, navigation, and storytelling. For a single unresolved interaction or data problem, test a focused component or motion lab (`Transitions.dev` for interrupted panel transitions, `Bencho` for held and repeated controls, `BoardUI` or `Evil Charts` for data with missing-value states) and never install a library just to match a sample's look. Whenever I cite a reference site as inspiration, inspect it live first, capture what makes its craft succeed, and explicitly invert its layout silhouette, palette, and backdrop metaphor so no concept reads as a clone. Scroll, hover, tap, navigate by keyboard, and inspect responsive behavior in a live browser before choosing visual directions. Record the direct URL, creator, interaction attempted, observed behavior, screenshot or evidence, principle to borrow, and one deliberate departure. Build original visual proof and implementations. A blocked or unavailable site or offline browser is an evidence gap; stop and report it rather than guessing interactions from search snippets.
 
 4. Establish five genuinely distinct directions
 
@@ -45,21 +45,29 @@ Complete five interpretations before considering extras. Choose a distinct edito
 04. Cinematic chapters: a project unfolds through scenes with chapter selection, pause, and a readable linear alternative.
 05. Retro workspace: projects open as useful documents with clean focus, back navigation, and a single-pane phone layout.
 
-Compare silhouette and reading order without color or branding. If two versions share the same skeleton, change the information architecture before polishing.
+Additional premises when the content warrants them include an interactive digital garden, a restrained gallery, or a creative coding experiment. Before writing production code, build a 5-row structural diff table comparing every candidate concept across `first action`, `navigation model`, `evidence sequence`, `reading order`, and `phone layout` without color or branding. If two versions share the same skeleton, change the information architecture before polishing.
 
 5. Build one complete version at a time
 
-Finish the current version through both review cycles before starting another. Keep each version runnable on its own with complete assets, source, routes, and a local start command. Work with the actual longest title, smallest image, missing optional field, and densest project. Keep minimalism scoped to clean code and zero dependency bloat, never stripping visual ambition or layout originality. Avoid generic card grids, synthetic AI-generated hero filler art, sterile `<pre>`-only cards, unexplained badges, filler copy, and ornamental dashboards. Use real app captures (< 80 KB WebP/AVIF), interactive Canvas/WebGL/DOM sandboxes, branded SVG architecture diagrams, and static-HTML project content (never JS-only `h1` or focus-destroying `.innerHTML = ""` click re-renders). Write mobile-first CSS (`min-width`), guard `:hover` inside `@media (hover: hover) and (pointer: fine)`, and enforce >= 44x44px mobile tap targets and >= 4.5:1 text contrast across both light and dark themes.
+Finish the current version through both review cycles before starting another. Keep each version runnable on its own with complete assets, source, routes, and a local start command. Work with the actual longest title, smallest image, missing optional field, and densest project. Keep minimalism scoped to clean code and zero dependency bloat, never stripping visual ambition or layout originality. Vary spatial pacing across sections with full-bleed breaks, typographic shifts, and bespoke interactive Canvas/WebGL/DOM instruments per showcase instead of repeating identical two-column cards or box-and-arrow flowcharts. Avoid generic card grids, dark-gold serif + rotating wireframe icosahedron + bento-card AI clichés, synthetic AI-generated hero filler art, sterile `<pre>`-only cards, unexplained badges, filler copy, and ornamental dashboards. Use real app captures (< 80 KB WebP/AVIF), interactive Canvas/WebGL/DOM sandboxes, kinetic typography, and static-HTML project content (never JS-only `h1` or focus-destroying `.innerHTML = ""` click re-renders; reserve architecture diagrams strictly for technical docs or explicit requests). Write mobile-first CSS (`min-width`), guard `:hover` inside `@media (hover: hover) and (pointer: fine)`, and enforce >= 44x44px mobile tap targets and >= 4.5:1 text contrast across both light and dark themes.
 
 Run a second discovery task with the hero hidden. Choose an approved project outside the featured group. From a phone and with a keyboard, find it by a clue a visitor might know, such as the year or kind of work. Follow its evidence, return, and reopen it by direct URL. Record the path and what the visitor can still learn if an external link dies. Repair a missing route before polishing the opening.
 
 6. Direct purposeful motion
 
-For each section choose a motion treatment or a reason to keep it still. Prefer GPU-composited transform and opacity, native View Transitions, and Web Animations API. Specify trigger, timing, easing, interruption cancellation, focus behavior, touch equivalent, and `prefers-reduced-motion` state. Prototype the hardest effect first and compare against a simple cut. Remove effects that hide text, delay entry, take over scrolling, or cause instability.
+Choose role-specific motion treatments grounded in the content rather than generic fade-ins:
+- Openings: video text mask, image stack, kinetic headline, or dithered transition.
+- Project exploration: accordion, hover index, X-ray reveal, split comparison, or slow 3D parallax.
+- Personality: cursor-aware illustrations, pixel creatures, ASCII animation, or halftone shifts.
+- Route continuity: editorial page turn, shared-image transition, or section color shift.
+
+For each section choose one purposeful motion treatment or a reason to keep it still. Prefer GPU-composited transform and opacity, native View Transitions, and Web Animations API. Specify start/end states, trigger, timing, easing, interruption cancellation, focus behavior, touch equivalent, and `prefers-reduced-motion` state. Run an interrupted-transition Back-button test: press Back mid-transition (including while assets are loading) and verify stale callbacks cancel cleanly while restoring the selected item, keyboard focus, and scroll position. Prototype the hardest effect first and compare against a simple cut. Remove effects that hide text, delay entry, take over scrolling, or cause instability.
 
 7. Run the mandatory two-pass review loop
 
 Capture named scenes for the baseline and each version at initial build, after pass one, and after pass two at 1440x900, 1280x800, 768x1024, and 390x844. Walk every route and control by keyboard, focus return, touch, back, refresh, reduced motion, and 200% zoom. Check zero horizontal overflow, contrast, visible focus, labels, missing assets, console errors, metadata, and broken links.
+
+Run blind critique discipline on every pass: inspect renders cold without defending the design or naming a favorite, and label self-critiques explicitly when no independent reviewer is used.
 
 Pass one challenges concept, hierarchy, blandness, flatness, and AI-template clichés across both light and dark themes: what could belong to anyone, where does the visitor hesitate, and which section hides the strongest evidence? Rebuild the weakest section if necessary.
 
@@ -67,7 +75,7 @@ Pass two challenges precision and usability: line breaks, alignment, spacing gap
 
 8. Score and preserve the evidence
 
-Use the same 100-point rubric on the baseline and every completed version: 15 each for originality/identity, typography/composition, navigation/UX, and motion/interaction; 10 each for personal storytelling, responsiveness, and accessibility; 5 each for performance and technical completeness/SEO. A broken essential task is a blocker regardless of score. Mark unverified criteria pending rather than inventing numbers.
+Use the same 100-point rubric on the baseline and every completed version: 15 each for originality/identity, typography/composition, navigation/UX, and motion/interaction; 10 each for personal storytelling, responsiveness, and accessibility; 5 each for performance and technical completeness/SEO. A broken essential task is a blocker regardless of score. Mark unverified criteria `pending` (never `0` or assumed perfect) rather than inventing numbers, and withhold total scores and final rankings whenever any required criterion is still pending.
 
 Organize outputs under research/, baseline/, version-01/ through version-05/, screenshots/, reviews/, comparison/, and development-log.md inside the isolated lab.
 

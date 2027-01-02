@@ -7,8 +7,8 @@
     "expect_phase_skills_include": [
       "neo-reference-batch-capture",
       "neo-brand-token-extract",
-      "diagram-design",
       "motion-graphics",
+      "bang-motion",
       "emil-design-eng",
       "mobile-native",
       "modern-web-guidance"
@@ -36,8 +36,8 @@
       "neo-reference-batch-capture",
       "neo-brand-token-extract",
       "impeccable",
-      "diagram-design",
       "motion-graphics",
+      "ui-ux-pro-max",
       "emil-design-eng",
       "mobile-native",
       "modern-web-guidance"
@@ -105,8 +105,8 @@
     "expect_phase_skills_include": [
       "neo-reference-batch-capture",
       "neo-brand-token-extract",
-      "diagram-design",
       "motion-graphics",
+      "bang-motion",
       "emil-design-eng",
       "mobile-native",
       "modern-web-guidance"
@@ -260,6 +260,18 @@
     "id": "creative-game",
     "input": "Prototype a distinctive Roblox game loop with a playable 60-second core mechanic",
     "expect_matched": "game",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "creative-video-montage",
+    "input": "Edit my raw trip clips and photos into a beat-synced 4K montage in Remotion with FFmpeg denoised dialogue and whisper captions",
+    "expect_matched": "video-production",
+    "expect_max_stages": 1
+  },
+  {
+    "id": "creative-video-reel",
+    "input": "Help me with local video editing using auto-editor and ffmpeg to cut clips and render mp4 for a reel edit",
+    "expect_matched": "video-production",
     "expect_max_stages": 1
   },
   {

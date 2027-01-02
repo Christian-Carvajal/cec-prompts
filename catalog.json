@@ -80,17 +80,17 @@
             "neo-reference-batch-capture",
             "neo-brand-token-extract"
           ],
-          "notes": "Fail-closed BrowserOS Neo research on godly.website, awwwards.com, minimal.gallery, curated.design, or domain benchmarks; pitch 2-3 distinct concepts when no visual mockup is locked."
+          "notes": "Fail-closed BrowserOS Neo research across independent craft leaders (Nicky Case, Maggie Appleton, Brittany Chiang, Emil Kowalski, Josh Comeau, Jhey Tompkins, Pamidor Studio), galleries (godly.website, awwwards.com, minimal.gallery, curated.design, SiteInspire, Land-book, Lapa Ninja, One Page Love, Codrops, GSAP Showcase), and component/motion labs (Transitions.dev, Bencho, BoardUI, Evil Charts), plus live inspection and silhouette/palette inversion of any user-named reference URL; pitch 2-3 distinct concepts using a 5-row wireframe diff table (first action, navigation model, evidence sequence, reading order, phone layout) without color or branding when no visual mockup is locked."
         },
         {
           "phase": 1,
           "name": "Art Direction & Visual Proof Build",
           "lead_skill": "frontend-design",
           "specialist_skills": [
-            "diagram-design",
-            "motion-graphics"
+            "motion-graphics",
+            "bang-motion"
           ],
-          "notes": "Swap specialists to logo-design or ui-ux-pro-max when matched to the brief. Ponytail applies to code/deps only, never visual craft; enforce the Real Visual Asset Ladder (no sterile <pre>-only cards or synthetic AI filler) and restrict compact-interface-design to dense dashboards/tables."
+          "notes": "Swap specialists to logo-design or ui-ux-pro-max when matched to the brief. Ponytail applies to code/deps only; follow the Anti-Documentation & Rhythm Rule (vary spatial pacing with full-bleed breaks, typographic shifts, and bespoke interactive Canvas/WebGL/DOM instruments; never repeat 2-column card walls or <rect> box-and-arrow flowcharts). Reserve diagram-design strictly for technical docs or explicit diagram requests, and compact-interface-design for dense dashboards/tables."
         },
         {
           "phase": 2,
@@ -100,7 +100,7 @@
             "mobile-native",
             "modern-web-guidance"
           ],
-          "notes": "Read every [installed, DMI] SKILL.md before editing; add apple-design [DMI] for gesture/sheet apps."
+          "notes": "Read every [installed, DMI] SKILL.md before editing; add apple-design [DMI] for gesture/sheet apps. Choose role-specific motion over generic fade-ins (openings, exploration, personality, route continuity) and run an interrupted-transition Back-button test (cancel stale callbacks, restore focus and scroll)."
         },
         {
           "phase": 3,
@@ -110,7 +110,7 @@
             "neo-responsive-ui-qa",
             "ui-auto-verifier"
           ],
-          "notes": "Fail-closed BrowserOS Neo captures at 1440x900 and 390x844 (light + dark), critiqued for blandness/flatness, plus sloplint.mjs --render."
+          "notes": "Fail-closed BrowserOS Neo captures at 1440x900 and 390x844 (light + dark) under blind critique discipline (inspect cold without defending the design or naming a favorite; withhold totals/rankings while any check is pending), critiqued for blandness, flatness, and repetitive templates. Fix real technical defects in sloplint.mjs --render without chopping natural copy or flattening intentional spectacle."
         }
       ],
       "mcps": [
@@ -440,17 +440,17 @@
             "neo-reference-batch-capture",
             "neo-brand-token-extract"
           ],
-          "notes": "Fail-closed BrowserOS Neo baseline + live gallery research (godly.website, awwwards.com, minimal.gallery, curated.design) before locking distinct concept directions."
+          "notes": "Fail-closed BrowserOS Neo baseline + live research across independent craft leaders (Nicky Case, Maggie Appleton, Brittany Chiang, Emil Kowalski, Josh Comeau, Jhey Tompkins, Pamidor Studio), galleries (godly.website, awwwards.com, minimal.gallery, curated.design, SiteInspire, Land-book, Lapa Ninja, One Page Love, Codrops, GSAP Showcase), and component/motion labs (Transitions.dev, Bencho, BoardUI, Evil Charts); verify distinct directions with a 5-row structural diff table (first action, navigation model, evidence sequence, reading order, phone layout) stripped of color and branding before coding."
         },
         {
           "phase": 1,
           "name": "Art Direction & Visual Proof Build",
           "lead_skill": "frontend-design",
           "specialist_skills": [
-            "diagram-design",
-            "motion-graphics"
+            "motion-graphics",
+            "bang-motion"
           ],
-          "notes": "Pair with cook for multi-round rubric scoring and stall-breaking; swap to logo-design or ui-ux-pro-max when matched. Ponytail = code/deps only; enforce the Real Visual Asset Ladder (no sterile <pre>-only cards or synthetic AI filler)."
+          "notes": "Pair with cook for multi-round rubric scoring and stall-breaking; swap to logo-design or ui-ux-pro-max when matched. Ponytail = code/deps only; follow the Anti-Documentation & Rhythm Rule (vary spatial pacing and build bespoke interactive Canvas/WebGL/DOM instruments; never repeat 2-column card walls, <pre>-only cards, or default <rect> flowcharts; reserve diagram-design for technical docs or explicit diagram requests)."
         },
         {
           "phase": 2,
@@ -460,7 +460,7 @@
             "mobile-native",
             "modern-web-guidance"
           ],
-          "notes": "Read every [installed, DMI] SKILL.md before editing; add apple-design [DMI] for gesture/sheet interactions."
+          "notes": "Read every [installed, DMI] SKILL.md before editing; add apple-design [DMI] for gesture/sheet interactions. Use role-specific motion treatments (openings, exploration, personality, route continuity) and verify interrupted-transition Back-button recovery (cancel stale callbacks, restore selected item, focus, and scroll)."
         },
         {
           "phase": 3,
@@ -470,7 +470,7 @@
             "neo-responsive-ui-qa",
             "ui-auto-verifier"
           ],
-          "notes": "Fail-closed BrowserOS Neo captures at 1440x900 and 390x844 (light + dark), critiqued for blandness/flatness, plus sloplint.mjs --render."
+          "notes": "Fail-closed BrowserOS Neo captures at 1440x900 and 390x844 (light + dark) under blind critique discipline (no defending the design or naming favorites; withhold totals/rankings while any check is pending), critiqued for blandness, flatness, and repetitive templates. Fix real technical defects in sloplint.mjs --render without flattening intentional spectacle."
         }
       ],
       "mcps": [
@@ -611,17 +611,17 @@
             "neo-reference-batch-capture",
             "neo-brand-token-extract"
           ],
-          "notes": "Fail-closed BrowserOS Neo audit of the existing site and top-tier references; pitch 2-3 visual rescue or overhaul directions when no mockup is locked."
+          "notes": "Fail-closed BrowserOS Neo audit of the existing site plus craft benchmarks (independent creators, live galleries, and focused labs like Transitions.dev, Bencho, BoardUI, Evil Charts); pitch 2-3 visual rescue or overhaul directions with a 5-row structural diff table (first action, navigation model, evidence sequence, reading order, phone layout) when no mockup is locked."
         },
         {
           "phase": 1,
           "name": "Existing-UI Rescue & Visual Proof Rebuild",
           "lead_skill": "impeccable",
           "specialist_skills": [
-            "diagram-design",
-            "motion-graphics"
+            "motion-graphics",
+            "ui-ux-pro-max"
           ],
-          "notes": "Keep impeccable as lead for existing-UI rescue; switch lead to frontend-design ONLY for a ground-up blank-slate overhaul (never stack both in the same phase). Ponytail = code/deps only; enforce the Real Visual Asset Ladder (no <pre>-only cards or synthetic AI filler)."
+          "notes": "Keep impeccable as lead for existing-UI rescue; switch lead to frontend-design ONLY for a ground-up blank-slate overhaul (never stack both in the same phase). Ponytail = code/deps only; follow the Anti-Documentation & Rhythm Rule (varied spatial pacing and bespoke interactive Canvas/WebGL/DOM instruments; never default <rect> flowcharts; reserve diagram-design strictly for technical docs or explicit diagram requests)."
         },
         {
           "phase": 2,
@@ -631,7 +631,7 @@
             "mobile-native",
             "modern-web-guidance"
           ],
-          "notes": "Read every [installed, DMI] SKILL.md before editing; add apple-design [DMI] for gesture/sheet flows."
+          "notes": "Read every [installed, DMI] SKILL.md before editing; add apple-design [DMI] for gesture/sheet flows. Apply role-specific motion and verify interrupted-transition Back-button recovery (cancel stale callbacks, restore focus and scroll)."
         },
         {
           "phase": 3,
@@ -641,7 +641,7 @@
             "neo-responsive-ui-qa",
             "ui-auto-verifier"
           ],
-          "notes": "Fail-closed BrowserOS Neo before/after captures at 1440x900 and 390x844 (light + dark), critiqued for blandness/flatness, plus sloplint.mjs --render."
+          "notes": "Fail-closed BrowserOS Neo before/after captures at 1440x900 and 390x844 (light + dark) under blind critique discipline (inspect cold without defending choices or naming favorites; withhold totals/rankings while any check is pending), critiqued for blandness, flatness, and repetitive templates. Fix real technical defects in sloplint.mjs --render without flattening intentional spectacle."
         }
       ],
       "mcps": [
@@ -3302,6 +3302,120 @@
       ],
       "verify_commands": [
         "Verify one playable 60-second loop with clear feedback and win/fail state"
+      ]
+    }
+  },
+  {
+    "id": "video-production",
+    "title": "Produce a beat-synced local AI video edit",
+    "category": "Creative production",
+    "path": "prompts/creative/video-production.md",
+    "inputs": "Raw photos or clips, audio track or dialogue clips, target aspect ratio, runtime goal, and strict exclusions",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "original",
+    "tags": [
+      "creative",
+      "video-editing",
+      "remotion",
+      "ffmpeg",
+      "montage",
+      "captions",
+      "beat-sync",
+      "motion-graphics"
+    ],
+    "intent": {
+      "triggers": [
+        "video edit",
+        "edit video",
+        "video editing",
+        "video montage",
+        "beat-synced",
+        "remotion",
+        "ffmpeg",
+        "auto-editor",
+        "whisper captions",
+        "year-end video",
+        "4k montage",
+        "cut clips",
+        "reel edit",
+        "denoise dialogue",
+        "render mp4"
+      ],
+      "avoid": [
+        "storyboard",
+        "animatic",
+        "ui transition",
+        "css animation"
+      ],
+      "chain_triggers": [
+        "edit video",
+        "video montage",
+        "render mp4",
+        "remotion"
+      ],
+      "stage_group": "video-production"
+    },
+    "deliverable": "Verified final MP4 export(s), media and beat manifests, reproducible render scripts, and a 5-frame QA report.",
+    "check": "Probe every export with ffprobe for h264, aac, yuv420p, and non-zero duration, then visually inspect 5 extracted still frames (start through end) before delivery.",
+    "source": {
+      "label": "FFmpeg H.264 Encoding Guide",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/H.264"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "video-editing",
+      "specialist_skills": [
+        "de-ai-writing"
+      ],
+      "phases": [
+        {
+          "phase": 0,
+          "name": "Toolchain Preflight & Media Scan",
+          "lead_skill": "video-editing",
+          "specialist_skills": [],
+          "notes": "Run cec setup-video --check (or --install / --scaffold) when cec-harness is present; scan photos and videos into manifest/media_manifest.json with rotation-aware ffprobe and contact sheets."
+        },
+        {
+          "phase": 1,
+          "name": "Beat Map, Audio Cleanup & Captions",
+          "lead_skill": "video-editing",
+          "specialist_skills": [
+            "de-ai-writing"
+          ],
+          "notes": "Extract BPM and 1s energy curves via analyze_beats.py; denoise dialogue with FFmpeg afftdn + loudnorm; run auto-editor and whisper-ctranslate2 for word-synced captions."
+        },
+        {
+          "phase": 2,
+          "name": "Remotion Composition & Dual-Master Render",
+          "lead_skill": "video-editing",
+          "specialist_skills": [],
+          "notes": "Author scenes with bundled Remotion 4.x guides; export 4K UHD master (--scale=2 --crf=15) and supersampled 1080p60 shareable MP4 (yuv420p)."
+        },
+        {
+          "phase": 3,
+          "name": "Stream Probe & 5-Frame Visual QA",
+          "lead_skill": "video-editing",
+          "specialist_skills": [],
+          "notes": "Run verify_render.mjs to validate h264/aac/yuv420p streams and visually inspect 5 extracted frames (start, 25%, 50%, 75%, end) before delivery."
+        }
+      ],
+      "mcps": [],
+      "clis": [
+        "cec",
+        "node",
+        "ffmpeg",
+        "ffprobe",
+        "uv",
+        "auto-editor",
+        "whisper-ctranslate2"
+      ],
+      "verify_commands": [
+        "cec setup-video --check --json",
+        "node <video-editing>/scripts/verify_render.mjs <export.mp4> --stills-dir <qa-dir>"
       ]
     }
   },

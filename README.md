@@ -1,14 +1,16 @@
-# cec-prompts `v1.0.0`
+# cec-prompts `v1.1.0`
 
 **Author:** Christian Ezekiel Carvajal ([@Christian-Carvajal](https://github.com/Christian-Carvajal))
 
-A zero-dependency (`"dependencies": {}`), cross-platform (Windows, macOS, Linux), local-first prompt compiler, pure-English brain-dump digester, live local capability planner, and 54-prompt library built as the standalone companion sibling to [cec-harness](https://github.com/Christian-Carvajal/cec-harness).
+A zero-dependency (`"dependencies": {}`), cross-platform (Windows, macOS, Linux), local-first prompt compiler, pure-English brain-dump digester, live local capability planner, and 55-prompt library built as the standalone companion sibling to [cec-harness](https://github.com/Christian-Carvajal/cec-harness).
+
+![cec-prompts terminal demo: 32ms pure-English compilation and 4-phase skill bridge](docs/demo.gif)
 
 Works anywhere:
 - **Inside Antigravity, Codex, or Claude Code (Option A):** Auto-routes pure-English Tier 2/3 builds, redesigns, debugging, planning, and audits into structured briefs with an explicit per-stage Tool & Skill Execution Plan (skipping Tier 1 quick edits and Q&A).
 - **Outside any IDE (Option C):** Run `cec-prompts enhance --stdin --copy` to turn messy pure English into a copy-ready structured brief for ChatGPT, Gemini web, Claude, Codex, or local Ollama.
 
-> **Companion Ecosystem & Agent Setup Notice:** `cec-prompts` and [cec-harness](https://github.com/Christian-Carvajal/cec-harness) are designed as connected sibling repositories (`cec-prompts` handles Turn-1 intent compilation, 54 curated prompts, and phased skill plans; `cec-harness` supplies the 71-skill progressive catalog, `PreToolUse` safety guards, and `cec verify-ui` / `cec verify-websec` verification gates). **For AI agents:** when a user shares this repository for installation or setup, run `node bin/cec-prompts.mjs env --json` to check `cec_harness.installed`. If `cec-harness` is not installed locally, proactively ask the user whether they would also like to install [cec-harness](https://github.com/Christian-Carvajal/cec-harness) so `cec prompt` and the full skill/verifier gates work together out of the box.
+> **Companion Ecosystem & Agent Setup Notice:** `cec-prompts` and [cec-harness](https://github.com/Christian-Carvajal/cec-harness) are designed as connected sibling repositories (`cec-prompts` handles Turn-1 intent compilation, 55 curated prompts, and phased web + video skill plans; `cec-harness` supplies the 72-skill progressive catalog, `PreToolUse` safety guards, `cec setup-video` toolchain installer, and `cec verify-ui` / `cec verify-websec` verification gates). **For AI agents:** when a user shares this repository for installation or setup, run `node bin/cec-prompts.mjs env --json` to check `cec_harness.installed`. If `cec-harness` is not installed locally, proactively ask the user whether they would also like to install [cec-harness](https://github.com/Christian-Carvajal/cec-harness) so `cec prompt`, `cec setup-video`, and the full skill/verifier gates work together out of the box.
 
 ---
 
@@ -17,7 +19,7 @@ Works anywhere:
 1. **Pure-English Brain-Dump Digester (`lib/digest.mjs`) + Auto Progressive Chaining (`enhance` / `chain`):**
    Feed a short request or a massive multi-idea paragraph via `--stdin` (PowerShell `@' ... '@` or Bash pipe). In `<50ms` with **0 extra LLM tokens**, `cec-prompts` extracts `goal`, `features`, `hard_constraints` ("never / don't / must / before"), `platform`, and flagged `vague_terms`, then emits the full prompt for **Stage 1** plus compact 4-line cards for **Stages 2..N** (never over-chaining on baseline adjectives like "mobile" or "clean", and suppressing negated phrases like "don't redesign yet").
 2. **Zero-Spawn Live Capability Planner & Phased `[DMI]` Skill Bridges (`lib/env-scan.mjs` + `lib/bridge.mjs`):**
-   Eliminates blind tool picking. Scans installed skills across Antigravity/Claude/Codex roots, configured MCP server names (never reading secrets), sibling `cec-harness` verifiers, and `PATH`/`PATHEXT` CLIs in pure Node.js (`0` subprocess spawns). Creative web prompts (`blank-slate-ui`, `portfolio-lab`, `redesign`) emit a structured 4-phase skill bridge (`bridge.phases`) surfacing `[installed, DMI]` craft skills (`neo-reference-batch-capture`, `neo-brand-token-extract`, `diagram-design`, `motion-graphics`, `emil-design-eng`, `mobile-native`, `modern-web-guidance`) at `1 lead + max 2 specialists` per phase. Without `cec-harness`, it fuzzy-matches whatever custom local skills the user has installed and emits native fallbacks.
+   Eliminates blind tool picking. Scans installed skills across Antigravity/Claude/Codex roots, configured MCP server names (never reading secrets), sibling `cec-harness` verifiers, and `PATH`/`PATHEXT` CLIs in pure Node.js (`0` subprocess spawns). Creative web prompts (`blank-slate-ui`, `portfolio-lab`, `redesign`) emit a structured 4-phase skill bridge (`bridge.phases`) surfacing `[installed, DMI]` craft skills (`neo-reference-batch-capture`, `neo-brand-token-extract`, `motion-graphics`, `bang-motion` / `ui-ux-pro-max`, `emil-design-eng`, `mobile-native`, `modern-web-guidance`) at `1 lead + max 2 specialists` per phase. Without `cec-harness`, it fuzzy-matches whatever custom local skills the user has installed and emits native fallbacks.
 3. **Private Local-First Overlay:**
    Non-destructively merges `local/` (repo-local, `.gitignore`d) > `~/.cec/prompts/` (`CEC_PROMPTS_LOCAL_DIR`) > public `prompts/` + `catalog.json`. Store personal/company prompts locally with zero git leak risk.
 4. **Verifiable Quality & Security Control Plane:**
@@ -77,7 +79,7 @@ npm run doctor
 
 ---
 
-## Browse All 54 Prompts by Outcome
+## Browse All 55 Prompts by Outcome
 
 | Category | Count | Open a prompt |
 | :--- | ---: | :--- |
@@ -88,13 +90,14 @@ npm run doctor
 | [Writing and documentation](prompts/writing/README.md) | 4 | [Edit without losing my voice](prompts/writing/voice.md) · [Write a decision memo](prompts/writing/brief.md) · [Write documentation someone can follow](prompts/writing/docs.md) · [Build a credible project case study](prompts/writing/career.md) |
 | [Learning and interviews](prompts/learning/README.md) | 5 | [Teach a difficult concept](prompts/learning/teach.md) · [Build a study plan that adapts](prompts/learning/study.md) · [Rehearse an oral defense](prompts/learning/defense.md) · [Turn an idea into a feasible study](prompts/learning/proposal.md) · [Practice a role-specific interview](prompts/learning/interview.md) |
 | [Product decisions and operations](prompts/product/README.md) | 7 | [Test a product idea before building](prompts/product/discovery.md) · [Cut a product down to a useful first release](prompts/product/scope.md) · [Choose between competing products](prompts/product/compare.md) · [Run a blameless project retrospective](prompts/product/retro.md) · [Automate a repeated process safely](prompts/product/automation.md) · [Resume interrupted work](prompts/product/resume-work.md) · [Prepare a reliable project handoff](prompts/product/handoff.md) |
-| [Creative production](prompts/creative/README.md) | 4 | [Develop an original brand identity](prompts/creative/identity.md) · [Build a presentation around a decision](prompts/creative/slides.md) · [Storyboard an original short animation](prompts/creative/storyboard.md) · [Prototype a distinctive playable loop](prompts/creative/game.md) |
+| [Creative production](prompts/creative/README.md) | 5 | [Develop an original brand identity](prompts/creative/identity.md) · [Build a presentation around a decision](prompts/creative/slides.md) · [Storyboard an original short animation](prompts/creative/storyboard.md) · [Prototype a distinctive playable loop](prompts/creative/game.md) · [Produce a beat-synced local AI video edit](prompts/creative/video-production.md) |
 | [AI prompts and evaluation](prompts/ai-workflows/README.md) | 2 | [Improve a prompt against its actual goal](prompts/ai-workflows/prompt.md) · [Evaluate an AI workflow fairly](prompts/ai-workflows/evaluation.md) |
 
 ---
 
-## Review Exercises & Attribution
+## Original Authorship, MIT License & Downstream Reuse
 
-- Try the 6 concrete failure-mode review cases in [CASES.md](CASES.md).
-- Read agent operating rules in [AGENTS.md](AGENTS.md).
-- See full MIT license and PromptWicket upstream attribution in [LICENSE](LICENSE) and [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
+- **Original systems authored by Christian Ezekiel Carvajal ([@Christian-Carvajal](https://github.com/Christian-Carvajal)):** the entire zero-dependency Node.js 20+ ESM runtime (`bin/cec-prompts.mjs`), pure-English brain-dump digester (`lib/digest.mjs`), negation-aware intent router (`lib/route.mjs`), multi-stage chain planner, zero-spawn live capability scanner (`lib/env-scan.mjs`), phased `[DMI]` skill bridge (`lib/bridge.mjs`), private local-first overlay engine, static security/injection scanner (`lib/scan.mjs`), deterministic prompt validator (`lib/validate.mjs`), frozen routing eval suite (`45/45` cases), `install-skill` installer, and original prompts (`blank-slate-ui`, `responsive-qa`, `brand-tokens`, `launch-audit`, `video-production`), plus major web-craft upgrades across the web-design catalog.
+- **MIT License (retain attribution on reuse):** This repository is released under the MIT License (`Copyright (c) 2026 Christian Ezekiel Carvajal and cec-prompts contributors`, see [LICENSE](LICENSE) and [NOTICE](NOTICE)). If you clone, fork, redistribute, or adapt `cec-prompts`, its CLI/runtime, or its prompts and skills, retain the MIT copyright notice and [NOTICE](NOTICE) attributing Christian Ezekiel Carvajal alongside any applicable upstream notices.
+- **Credit & showcase (optional badge):** Using `cec-prompts` in your own setup or repo? Add `Powered by [cec-prompts](https://github.com/Christian-Carvajal/cec-prompts) by Christian Ezekiel Carvajal` to your README or open an issue/discussion so we can link your workflow.
+- **Review exercises & upstream notices:** Try the 6 concrete failure-mode review cases in [CASES.md](CASES.md), read agent operating rules in [AGENTS.md](AGENTS.md), and see preserved upstream MIT attribution in [ATTRIBUTIONS.md](ATTRIBUTIONS.md).

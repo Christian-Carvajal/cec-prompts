@@ -26,11 +26,11 @@ Choose references for different reasons, including one outside the product categ
 
 1. Inspect contrasting live references
 
-Define the design question before collecting screens. Select a direct competitor for navigation, an unrelated experience for storytelling, and a restrained example for legibility. Use discovery galleries only to find the underlying work. On each live site land cold, locate a specific item, inspect its detail, and return to the starting point. Record time or clicks only when you actually measured them.
+Define the design question before collecting screens. Select a direct competitor for navigation, an unrelated experience for storytelling, and a restrained example for legibility. Draw from independent craft leaders (`Nicky Case`, `Maggie Appleton`, `Brittany Chiang`, `Emil Kowalski`, `Josh Comeau`, `Jhey Tompkins`, `Pamidor Studio`) and live galleries (`godly.website`, `awwwards.com`, `minimal.gallery`, `curated.design`, `SiteInspire`, `Land-book`, `Lapa Ninja`, `One Page Love`, `Codrops`, `GSAP Showcase`) to reach underlying sites. On each live site land cold, locate a specific item, inspect its detail, and return to the starting point. Record time or clicks only when you actually measured them.
 
 2. Inspect the interaction mechanics
 
-A static gallery screenshot only shows composition. For specific behavior, inspect how live controls handle focus, keyboard navigation, narrow-screen reflow, loading latency, and rapid reversal. Prefer native web primitives (`<dialog>`, Popover API, CSS Grid, View Transitions) over heavy widget dependencies unless the task genuinely demands them.
+A static gallery screenshot only shows composition. For specific behavior, inspect how live controls handle focus, keyboard navigation, narrow-screen reflow, loading latency, and rapid reversal. For a single unresolved interaction or data pattern, inspect a focused component or motion lab (`Transitions.dev` for interrupted panel transitions, `Bencho` for held/repeated controls, `BoardUI` or `Evil Charts` for missing-value states) before inventing a solution, and never install a library just to copy its surface. Prefer native web primitives (`<dialog>`, Popover API, CSS Grid, View Transitions) over heavy widget dependencies unless the task genuinely demands them.
 
 3. Build an evidence card
 
