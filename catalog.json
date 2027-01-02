@@ -1,0 +1,3418 @@
+[
+  {
+    "id": "blank-slate-ui",
+    "title": "Design and build a website from a blank slate",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/blank-slate-ui.md",
+    "inputs": "Product or person, core audience, content facts, primary visitor action, and stack limits",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "original",
+    "deliverable": "A runnable, subject-grounded web implementation with semantic CSS tokens, verified 1440x900 and 390x844 checks, and explicit remaining trade-offs.",
+    "check": "Hide brand copy and inspect the 1440x900 and 390x844 renders: confirm distinct subject-grounded hierarchy, zero horizontal overflow, >= 44x44px tap targets, and >= 4.5:1 body contrast before polishing decoration.",
+    "source": {
+      "label": "W3C WCAG 2.2 Target Size (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+    },
+    "tags": [
+      "web-design",
+      "landing-page",
+      "portfolio",
+      "website",
+      "frontend",
+      "html-css",
+      "greenfield"
+    ],
+    "intent": {
+      "triggers": [
+        "blank slate",
+        "from scratch",
+        "build a website",
+        "build a portfolio",
+        "build a landing page",
+        "make a website",
+        "create a website",
+        "new website",
+        "new landing page",
+        "make a portfolio",
+        "create a portfolio",
+        "landing page",
+        "web app ui",
+        "design a website",
+        "build me a site"
+      ],
+      "avoid": [
+        "redesign",
+        "existing site",
+        "existing website",
+        "rescue",
+        "critique",
+        "screenshot",
+        "five portfolios",
+        "five options",
+        "audit headers",
+        "extract tokens"
+      ],
+      "chain_triggers": [
+        "build a website",
+        "build a portfolio",
+        "build a landing page",
+        "from scratch"
+      ],
+      "stage_group": "web-build"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "frontend-design",
+      "specialist_skills": [
+        "web-design-evidence",
+        "modern-web-guidance"
+      ],
+      "phases": [
+        {
+          "phase": 0,
+          "name": "Live Aesthetic Research & Concept Pitch",
+          "lead_skill": "web-design-evidence",
+          "specialist_skills": [
+            "neo-reference-batch-capture",
+            "neo-brand-token-extract"
+          ],
+          "notes": "Fail-closed BrowserOS Neo research on godly.website, awwwards.com, minimal.gallery, curated.design, or domain benchmarks; pitch 2-3 distinct concepts when no visual mockup is locked."
+        },
+        {
+          "phase": 1,
+          "name": "Art Direction & Visual Proof Build",
+          "lead_skill": "frontend-design",
+          "specialist_skills": [
+            "diagram-design",
+            "motion-graphics"
+          ],
+          "notes": "Swap specialists to logo-design or ui-ux-pro-max when matched to the brief. Ponytail applies to code/deps only, never visual craft; enforce the Real Visual Asset Ladder (no sterile <pre>-only cards or synthetic AI filler) and restrict compact-interface-design to dense dashboards/tables."
+        },
+        {
+          "phase": 2,
+          "name": "Craft, Motion & Mobile-Native Polish",
+          "lead_skill": "emil-design-eng",
+          "specialist_skills": [
+            "mobile-native",
+            "modern-web-guidance"
+          ],
+          "notes": "Read every [installed, DMI] SKILL.md before editing; add apple-design [DMI] for gesture/sheet apps."
+        },
+        {
+          "phase": 3,
+          "name": "Visual Critique & Mechanical QA",
+          "lead_skill": "impeccable",
+          "specialist_skills": [
+            "neo-responsive-ui-qa",
+            "ui-auto-verifier"
+          ],
+          "notes": "Fail-closed BrowserOS Neo captures at 1440x900 and 390x844 (light + dark), critiqued for blandness/flatness, plus sloplint.mjs --render."
+        }
+      ],
+      "mcps": [
+        "browseros-neo",
+        "context7"
+      ],
+      "clis": [
+        "node",
+        "rg",
+        "cec"
+      ],
+      "verify_commands": [
+        "cec verify-ui <target> --sloplint --json",
+        "sloplint.mjs <file> --render",
+        "BrowserOS Neo QA at 1440x900 and 390x844 (light + dark)"
+      ]
+    }
+  },
+  {
+    "id": "responsive-qa",
+    "title": "Run a multi-viewport live UI QA pass",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/responsive-qa.md",
+    "inputs": "Target URL or local preview command, priority user journeys, and interactive states to test",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "original",
+    "deliverable": "A viewport-by-viewport QA report with exact failing selectors, observed metrics, minimal fixes or patch plan, and before/after verification status.",
+    "check": "Capture and inspect both 1440x900 desktop and 390x844 mobile in live rendered states (initial, open menu/modal, error state); verify zero overflow (`scrollWidth <= clientWidth`), zero broken images (`naturalWidth > 0`), visible keyboard focus return, and zero console errors.",
+    "source": {
+      "label": "W3C WCAG 2.2 Reflow (1.4.10)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html"
+    },
+    "tags": [
+      "web-design",
+      "qa",
+      "responsive",
+      "mobile",
+      "viewport",
+      "overflow",
+      "browseros-neo"
+    ],
+    "intent": {
+      "triggers": [
+        "responsive qa",
+        "live ui qa",
+        "ui qa",
+        "check overflow",
+        "mobile overflow",
+        "overflowing",
+        "clipped buttons",
+        "broken images",
+        "viewport check",
+        "audit mobile",
+        "test on mobile",
+        "check mobile layout",
+        "1440x900",
+        "390x844"
+      ],
+      "avoid": [
+        "from scratch",
+        "build a portfolio",
+        "build a website"
+      ],
+      "chain_triggers": [
+        "responsive qa",
+        "live ui qa",
+        "check overflow",
+        "audit mobile",
+        "verify mobile",
+        "test on mobile",
+        "mobile qa",
+        "overflow audit"
+      ],
+      "stage_group": "web-qa"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "neo-responsive-ui-qa",
+      "specialist_skills": [
+        "ui-auto-verifier",
+        "mobile-native"
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "node",
+        "cec"
+      ],
+      "verify_commands": [
+        "cec verify-ui <target> --sloplint --json",
+        "sloplint.mjs <file> --render",
+        "BrowserOS Neo QA at 1440x900 and 390x844"
+      ]
+    }
+  },
+  {
+    "id": "brand-tokens",
+    "title": "Extract live brand tokens and design constraints",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/brand-tokens.md",
+    "inputs": "Target URL or local build, brand goals, and the new product or surface that will consume the tokens",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "original",
+    "deliverable": "A verified CSS custom property block, a concise DESIGN.md token contract with contrast notes, and an explicit borrow-versus-depart table.",
+    "check": "Audit computed styles on a live target (never guessing from a static screenshot), map primitives to semantic CSS custom properties, and prove one deliberate departure so the resulting DESIGN.md serves the new content instead of cloning the reference.",
+    "source": {
+      "label": "MDN on Using CSS custom properties",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties"
+    },
+    "tags": [
+      "web-design",
+      "brand",
+      "tokens",
+      "design-md",
+      "palette",
+      "typography",
+      "css-variables"
+    ],
+    "intent": {
+      "triggers": [
+        "brand tokens",
+        "extract tokens",
+        "extract colors",
+        "extract fonts",
+        "extract palette",
+        "computed styles",
+        "design.md",
+        "css custom properties",
+        "brand audit",
+        "copy styles from"
+      ],
+      "avoid": [
+        "component library",
+        "design system migration"
+      ],
+      "chain_triggers": [
+        "extract brand tokens",
+        "extract tokens",
+        "extract palette",
+        "design.md tokens"
+      ],
+      "stage_group": "web-research"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "neo-brand-token-extract",
+      "specialist_skills": [
+        "web-design-evidence"
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "node",
+        "rg"
+      ],
+      "verify_commands": [
+        "Verify contrast >= 4.5:1 text / 3:1 UI on extracted token pairs"
+      ]
+    }
+  },
+  {
+    "id": "launch-audit",
+    "title": "Run a pre-launch web security and discoverability audit",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/launch-audit.md",
+    "inputs": "Built web directory or staging URL, hosting platform, public vs private intent, and release constraints",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "original",
+    "deliverable": "A pre-launch pass/fail audit covering security headers, secret isolation, DOM safety, asset integrity, and SEO/indexability, with exact remediation steps for every blocker.",
+    "check": "Verify response headers (CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy), scan for leaked secrets/unsafe DOM sinks (innerHTML/eval), and confirm canonical/OG/robots/sitemap reachability on the built output before release.",
+    "source": {
+      "label": "OWASP Secure Headers Project",
+      "url": "https://owasp.org/www-project-secure-headers/"
+    },
+    "tags": [
+      "web-design",
+      "launch",
+      "seo",
+      "security-headers",
+      "csp",
+      "hsts",
+      "netlify",
+      "vercel",
+      "pre-launch"
+    ],
+    "intent": {
+      "triggers": [
+        "launch audit",
+        "pre-launch",
+        "before deploy",
+        "before deploying",
+        "security headers",
+        "csp",
+        "hsts",
+        "seo audit",
+        "check seo",
+        "robots.txt",
+        "sitemap",
+        "opengraph",
+        "netlify deploy",
+        "vercel deploy",
+        "deploy audit",
+        "check headers"
+      ],
+      "avoid": [
+        "backend auth",
+        "sql injection",
+        "release rollback"
+      ],
+      "chain_triggers": [
+        "security headers",
+        "check seo",
+        "seo audit",
+        "pre-launch",
+        "before deploy",
+        "before deploying",
+        "before netlify deploy",
+        "netlify deploy",
+        "vercel deploy",
+        "csp",
+        "hsts",
+        "sitemap",
+        "robots.txt"
+      ],
+      "stage_group": "web-launch"
+    },
+    "bridge": {
+      "tier": 3,
+      "lead_skill": "neo-public-launch-audit",
+      "specialist_skills": [
+        "gold-standard-security-foundation",
+        "ui-auto-verifier"
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "cec",
+        "node",
+        "rg"
+      ],
+      "verify_commands": [
+        "cec verify-websec <dir>",
+        "cec verify-ui <dir>",
+        "cec audit-secrets <dir>"
+      ]
+    }
+  },
+  {
+    "id": "portfolio-lab",
+    "title": "Build five distinct portfolios",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/portfolio-lab.md",
+    "inputs": "My approved biography, work samples, design constraints and preferred tools",
+    "slots": [
+      "source",
+      "brief",
+      "constraints"
+    ],
+    "mode": "multi-stage",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "web-design",
+      "portfolio",
+      "multi-concept",
+      "comparison",
+      "design-lab"
+    ],
+    "intent": {
+      "triggers": [
+        "five portfolios",
+        "five distinct portfolios",
+        "portfolio lab",
+        "multiple portfolio concepts",
+        "five portfolio options",
+        "compare five designs",
+        "portfolio drafts",
+        "website drafts",
+        "3 drafts",
+        "three drafts",
+        "three portfolio",
+        "multiple drafts",
+        "draft of the ui",
+        "ui drafts"
+      ],
+      "avoid": [
+        "single landing page",
+        "redesign",
+        "critique"
+      ],
+      "chain_triggers": [],
+      "stage_group": "web-build"
+    },
+    "deliverable": "A local comparison of the baseline and at least five runnable designs, with content audits, two revision passes per design, viewport controls and an evidence-backed recommendation. With chat only, provide independently usable page source in stages and mark browser checks pending.",
+    "check": "Run a second discovery task with the hero hidden. Choose an approved project outside the featured group. From a phone and with a keyboard, find it by a clue a visitor might know, such as the year or kind of work.",
+    "source": {
+      "label": "Brittany Chiang's project archive",
+      "url": "https://brittanychiang.com/archive"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "frontend-design",
+      "specialist_skills": [
+        "cook",
+        "neo-responsive-ui-qa"
+      ],
+      "phases": [
+        {
+          "phase": 0,
+          "name": "Live Aesthetic Research & Concept Pitch",
+          "lead_skill": "web-design-evidence",
+          "specialist_skills": [
+            "neo-reference-batch-capture",
+            "neo-brand-token-extract"
+          ],
+          "notes": "Fail-closed BrowserOS Neo baseline + live gallery research (godly.website, awwwards.com, minimal.gallery, curated.design) before locking distinct concept directions."
+        },
+        {
+          "phase": 1,
+          "name": "Art Direction & Visual Proof Build",
+          "lead_skill": "frontend-design",
+          "specialist_skills": [
+            "diagram-design",
+            "motion-graphics"
+          ],
+          "notes": "Pair with cook for multi-round rubric scoring and stall-breaking; swap to logo-design or ui-ux-pro-max when matched. Ponytail = code/deps only; enforce the Real Visual Asset Ladder (no sterile <pre>-only cards or synthetic AI filler)."
+        },
+        {
+          "phase": 2,
+          "name": "Craft, Motion & Mobile-Native Polish",
+          "lead_skill": "emil-design-eng",
+          "specialist_skills": [
+            "mobile-native",
+            "modern-web-guidance"
+          ],
+          "notes": "Read every [installed, DMI] SKILL.md before editing; add apple-design [DMI] for gesture/sheet interactions."
+        },
+        {
+          "phase": 3,
+          "name": "Visual Critique & Mechanical QA",
+          "lead_skill": "impeccable",
+          "specialist_skills": [
+            "neo-responsive-ui-qa",
+            "ui-auto-verifier"
+          ],
+          "notes": "Fail-closed BrowserOS Neo captures at 1440x900 and 390x844 (light + dark), critiqued for blandness/flatness, plus sloplint.mjs --render."
+        }
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "node",
+        "cec"
+      ],
+      "verify_commands": [
+        "cec verify-ui <version-dir> --sloplint --json",
+        "sloplint.mjs <file> --render",
+        "BrowserOS Neo QA at 1440x900 and 390x844 (light + dark)"
+      ]
+    }
+  },
+  {
+    "id": "design-research",
+    "title": "Research a visual direction",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/design-research.md",
+    "inputs": "Audience, product, existing screenshots, references and desired impression",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "web-design",
+      "research",
+      "references",
+      "art-direction",
+      "visual-direction"
+    ],
+    "intent": {
+      "triggers": [
+        "visual direction",
+        "design research",
+        "study references",
+        "competitor design",
+        "reference sites",
+        "art direction"
+      ],
+      "avoid": [
+        "extract tokens",
+        "build from scratch",
+        "critique screenshot"
+      ],
+      "chain_triggers": [
+        "design research",
+        "research visual direction",
+        "study references"
+      ],
+      "stage_group": "web-research"
+    },
+    "deliverable": "A sourced visual brief with annotated decisions, a rough layout in words and a first prototype experiment.",
+    "check": "First record only the page, device, input and observable change. Then give your interpretation and a competing explanation.",
+    "source": {
+      "label": "GOV.UK's guide to analysing research sessions",
+      "url": "https://www.gov.uk/service-manual/user-research/analyse-a-research-session"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "web-design-evidence",
+      "specialist_skills": [
+        "neo-reference-batch-capture"
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "node"
+      ],
+      "verify_commands": [
+        "Verify live URL evidence cards (never infer interactions from snippets alone)"
+      ]
+    }
+  },
+  {
+    "id": "redesign",
+    "title": "Rescue an existing website",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/redesign.md",
+    "inputs": "Current pages, core audience, priority journey and nonnegotiable behavior",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "web-design",
+      "redesign",
+      "ux",
+      "conversion",
+      "revamp",
+      "existing-site"
+    ],
+    "intent": {
+      "triggers": [
+        "redesign",
+        "rescue website",
+        "revamp site",
+        "fix my website",
+        "improve existing website",
+        "rework homepage",
+        "existing site"
+      ],
+      "avoid": [
+        "from scratch",
+        "critique only",
+        "screenshot only",
+        "brand tokens"
+      ],
+      "chain_triggers": [],
+      "stage_group": "web-build"
+    },
+    "deliverable": "A revised page or implementation-ready patch, a before/after explanation and concrete remaining risks.",
+    "check": "Write one neutral task before either design is tested. Give the visitor a goal without naming the control, label or path you hope they find.",
+    "source": {
+      "label": "GOV.UK on moderated usability testing",
+      "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "impeccable",
+      "specialist_skills": [
+        "neo-responsive-ui-qa",
+        "ui-auto-verifier"
+      ],
+      "phases": [
+        {
+          "phase": 0,
+          "name": "Live Aesthetic Research & Baseline Audit",
+          "lead_skill": "web-design-evidence",
+          "specialist_skills": [
+            "neo-reference-batch-capture",
+            "neo-brand-token-extract"
+          ],
+          "notes": "Fail-closed BrowserOS Neo audit of the existing site and top-tier references; pitch 2-3 visual rescue or overhaul directions when no mockup is locked."
+        },
+        {
+          "phase": 1,
+          "name": "Existing-UI Rescue & Visual Proof Rebuild",
+          "lead_skill": "impeccable",
+          "specialist_skills": [
+            "diagram-design",
+            "motion-graphics"
+          ],
+          "notes": "Keep impeccable as lead for existing-UI rescue; switch lead to frontend-design ONLY for a ground-up blank-slate overhaul (never stack both in the same phase). Ponytail = code/deps only; enforce the Real Visual Asset Ladder (no <pre>-only cards or synthetic AI filler)."
+        },
+        {
+          "phase": 2,
+          "name": "Craft, Motion & Mobile-Native Polish",
+          "lead_skill": "emil-design-eng",
+          "specialist_skills": [
+            "mobile-native",
+            "modern-web-guidance"
+          ],
+          "notes": "Read every [installed, DMI] SKILL.md before editing; add apple-design [DMI] for gesture/sheet flows."
+        },
+        {
+          "phase": 3,
+          "name": "Visual Critique & Mechanical QA",
+          "lead_skill": "impeccable",
+          "specialist_skills": [
+            "neo-responsive-ui-qa",
+            "ui-auto-verifier"
+          ],
+          "notes": "Fail-closed BrowserOS Neo before/after captures at 1440x900 and 390x844 (light + dark), critiqued for blandness/flatness, plus sloplint.mjs --render."
+        }
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "node",
+        "cec",
+        "rg"
+      ],
+      "verify_commands": [
+        "cec verify-ui <target> --sloplint --json",
+        "sloplint.mjs <file> --render",
+        "BrowserOS Neo QA at 1440x900 and 390x844 (light + dark)"
+      ]
+    }
+  },
+  {
+    "id": "motion",
+    "title": "Direct an interaction sequence",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/motion.md",
+    "inputs": "Screen states, purpose, device constraints and motion budget",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "web-design",
+      "motion",
+      "animation",
+      "transitions",
+      "microinteraction",
+      "spring"
+    ],
+    "intent": {
+      "triggers": [
+        "animation",
+        "animations",
+        "motion",
+        "transition",
+        "transitions",
+        "microinteraction",
+        "view transition",
+        "tab animation",
+        "tab animations",
+        "smooth transition",
+        "keyframe"
+      ],
+      "avoid": [
+        "storyboard",
+        "promo video"
+      ],
+      "chain_triggers": [
+        "animation",
+        "animations",
+        "tab animation",
+        "tab animations",
+        "smooth transition",
+        "transitions",
+        "microinteraction",
+        "view transition"
+      ],
+      "stage_group": "web-motion"
+    },
+    "deliverable": "A state table, minimal implementation and a playback checklist covering the busiest moment.",
+    "check": "With the Web Animations API, cancel a running animation, account for rejection of its current finished promise and handle only the expected cancellation.",
+    "source": {
+      "label": "MDN on Animation.cancel()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Animation/cancel"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "emil-design-eng",
+      "specialist_skills": [
+        "motion-graphics",
+        "frontend-a11y"
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "node"
+      ],
+      "verify_commands": [
+        "Verify rapid reversal cancellation and prefers-reduced-motion fallback"
+      ]
+    }
+  },
+  {
+    "id": "accessibility",
+    "title": "Trace an accessible journey",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/accessibility.md",
+    "inputs": "Page source or screenshots, intended journey and assistive technology available",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "web-design",
+      "accessibility",
+      "a11y",
+      "wcag",
+      "keyboard",
+      "screen-reader",
+      "focus"
+    ],
+    "intent": {
+      "triggers": [
+        "accessibility",
+        "a11y",
+        "wcag",
+        "keyboard navigation",
+        "screen reader",
+        "focus trap",
+        "focus return",
+        "accessible form",
+        "aria"
+      ],
+      "avoid": [
+        "from scratch"
+      ],
+      "chain_triggers": [
+        "accessibility audit",
+        "wcag audit",
+        "keyboard audit",
+        "screen reader audit",
+        "fix focus trap"
+      ],
+      "stage_group": "web-a11y"
+    },
+    "deliverable": "Prioritized barriers with the affected step, impact, minimal remediation and a retest for each.",
+    "check": "Submit two invalid fields in a safe fixture. Follow the summary link for the second field, repair just that value and submit again. Verify that the remaining error is discoverable, its wording agrees with the field and earlier valid input survives.",
+    "source": {
+      "label": "GOV.UK's error summary pattern",
+      "url": "https://design-system.service.gov.uk/components/error-summary/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "frontend-a11y",
+      "specialist_skills": [
+        "ui-auto-verifier",
+        "neo-responsive-ui-qa"
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "cec",
+        "node"
+      ],
+      "verify_commands": [
+        "cec verify-ui <target>",
+        "Walk primary journey keyboard-only + 200% zoom"
+      ]
+    }
+  },
+  {
+    "id": "visual-review",
+    "title": "Critique a rendered interface",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/visual-review.md",
+    "inputs": "Renders at multiple sizes, user task, brand intent and constraints",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "web-design",
+      "critique",
+      "visual-review",
+      "screenshot",
+      "ui-review",
+      "hierarchy"
+    ],
+    "intent": {
+      "triggers": [
+        "critique",
+        "visual review",
+        "review ui",
+        "review design",
+        "critique screenshot",
+        "critique my page",
+        "review these renders",
+        "ui feedback",
+        "design feedback"
+      ],
+      "avoid": [
+        "redesign code",
+        "rewrite html",
+        "build from scratch"
+      ],
+      "chain_triggers": [
+        "visual critique",
+        "critique rendered interface",
+        "ui critique"
+      ],
+      "stage_group": "web-review"
+    },
+    "deliverable": "An annotated critique by region, proposed layout and a second-pass decision on each revision.",
+    "check": "Read only the visible headings and predict the page structure. Compare that reading with the visual emphasis given to labels, badges and actions.",
+    "source": {
+      "label": "GOV.UK's typography guidance for headings",
+      "url": "https://design-system.service.gov.uk/styles/headings/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "impeccable",
+      "specialist_skills": [
+        "ui-auto-verifier"
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "cec",
+        "node"
+      ],
+      "verify_commands": [
+        "Inspect 1440x900 and 390x844 renders cold before reading rationale"
+      ]
+    }
+  },
+  {
+    "id": "design-system",
+    "title": "Extract a design system",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/design-system.md",
+    "inputs": "Screens, component source, brand rules and platform",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "web-design",
+      "design-system",
+      "components",
+      "tokens",
+      "ui-kit"
+    ],
+    "intent": {
+      "triggers": [
+        "design system",
+        "component library",
+        "unify buttons",
+        "shared components",
+        "inconsistent components",
+        "token hierarchy"
+      ],
+      "avoid": [
+        "single landing page",
+        "extract brand tokens"
+      ],
+      "chain_triggers": [
+        "extract design system",
+        "unify design system",
+        "component contract"
+      ],
+      "stage_group": "web-system"
+    },
+    "deliverable": "Token definitions, reusable component contracts and a migration sequence with the first example.",
+    "check": "Before promoting a local pattern, find two real uses and one counterexample. Show which behavior must stay consistent, which states need variation and whether an existing component already solves it.",
+    "source": {
+      "label": "GOV.UK Design System contribution criteria",
+      "url": "https://design-system.service.gov.uk/community/contribution-criteria/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "impeccable",
+      "specialist_skills": [
+        "compact-interface-design",
+        "frontend-a11y"
+      ],
+      "mcps": [
+        "codebase-memory"
+      ],
+      "clis": [
+        "rg",
+        "node"
+      ],
+      "verify_commands": [
+        "Verify token migration on 1 dense and 1 sparse screen"
+      ]
+    }
+  },
+  {
+    "id": "dashboard",
+    "title": "Design a dashboard for action",
+    "category": "Web design and interaction",
+    "path": "prompts/web-design/dashboard.md",
+    "inputs": "Role, recurring decision, metrics and data refresh rules",
+    "slots": [
+      "brief",
+      "constraints"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "web-design",
+      "dashboard",
+      "tables",
+      "metrics",
+      "admin",
+      "ops-ui"
+    ],
+    "intent": {
+      "triggers": [
+        "dashboard",
+        "admin panel",
+        "metrics view",
+        "operations table",
+        "monitoring ui",
+        "dense table",
+        "kpi view"
+      ],
+      "avoid": [
+        "landing page",
+        "portfolio"
+      ],
+      "chain_triggers": [
+        "build dashboard",
+        "admin dashboard",
+        "metrics dashboard"
+      ],
+      "stage_group": "web-build"
+    },
+    "deliverable": "A layout or usable component, data contract and example states including an explicit missing-data view.",
+    "check": "Hide the chart. Using only the nearby summary and accessible detail, identify the highest-priority exception, its timestamp and the records behind it.",
+    "source": {
+      "label": "W3C guidance on complex images",
+      "url": "https://www.w3.org/WAI/tutorials/images/complex/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "compact-interface-design",
+      "specialist_skills": [
+        "frontend-a11y",
+        "neo-responsive-ui-qa"
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "cec",
+        "node"
+      ],
+      "verify_commands": [
+        "cec verify-ui <target>",
+        "Reconcile summary counts vs filtered table + stale state"
+      ]
+    }
+  },
+  {
+    "id": "vertical-slice",
+    "title": "Build the first working feature",
+    "category": "Software engineering",
+    "path": "prompts/software-engineering/vertical-slice.md",
+    "inputs": "Goal, existing stack, users and constraints",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "engineering",
+      "feature",
+      "mvp",
+      "vertical-slice",
+      "end-to-end"
+    ],
+    "intent": {
+      "triggers": [
+        "vertical slice",
+        "first working feature",
+        "build a feature",
+        "end to end feature",
+        "implement feature",
+        "build the mvp feature"
+      ],
+      "avoid": [
+        "refactor",
+        "debug",
+        "landing page"
+      ],
+      "chain_triggers": [
+        "build the first working feature",
+        "implement vertical slice",
+        "build end-to-end feature"
+      ],
+      "stage_group": "eng-build"
+    },
+    "deliverable": "Working changes or complete files with run instructions, test results, data assumptions and a rollback path.",
+    "check": "In a disposable fixture distinguish three outcomes. Reject invalid input before work starts, lose the response after a successful write, then reuse the same operation identifier with changed input.",
+    "source": {
+      "label": "Stripe's idempotent request documentation",
+      "url": "https://docs.stripe.com/api/idempotent_requests"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "ponytail",
+      "specialist_skills": [
+        "tdd",
+        "codebase-memory"
+      ],
+      "mcps": [
+        "codebase-memory",
+        "context7"
+      ],
+      "clis": [
+        "rg",
+        "sg",
+        "node",
+        "git"
+      ],
+      "verify_commands": [
+        "Run project native test runner on the vertical slice"
+      ]
+    }
+  },
+  {
+    "id": "onboarding",
+    "title": "Understand an unfamiliar codebase",
+    "category": "Software engineering",
+    "path": "prompts/software-engineering/onboarding.md",
+    "inputs": "Repository or selected files and the first change I need to make",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "engineering",
+      "onboarding",
+      "codebase",
+      "architecture",
+      "explore"
+    ],
+    "intent": {
+      "triggers": [
+        "understand codebase",
+        "unfamiliar codebase",
+        "onboard",
+        "map this repo",
+        "how does this codebase work",
+        "explain this repository"
+      ],
+      "avoid": [
+        "refactor",
+        "debug"
+      ],
+      "chain_triggers": [
+        "map the codebase",
+        "understand this repo"
+      ],
+      "stage_group": "eng-explore"
+    },
+    "deliverable": "A compact call map, setup commands with evidence and the safest first edit.",
+    "check": "Take one real request or job and draw the caller tree. Mark asynchronous handoffs and distinguish two children of one parent from a chain of calls.",
+    "source": {
+      "label": "OpenTelemetry's trace example",
+      "url": "https://opentelemetry.io/docs/concepts/signals/traces/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "codebase-memory",
+      "specialist_skills": [
+        "ast-grep"
+      ],
+      "mcps": [
+        "codebase-memory"
+      ],
+      "clis": [
+        "rg",
+        "sg",
+        "git"
+      ],
+      "verify_commands": [
+        "Trace one real entrypoint to persistence/output"
+      ]
+    }
+  },
+  {
+    "id": "debug",
+    "title": "Diagnose a stubborn defect",
+    "category": "Software engineering",
+    "path": "prompts/software-engineering/debug.md",
+    "inputs": "Expected behavior, symptoms, reproduction steps and recent changes",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "engineering",
+      "debug",
+      "bug",
+      "defect",
+      "crash",
+      "flaky",
+      "duplicate",
+      "race-condition"
+    ],
+    "intent": {
+      "triggers": [
+        "debug",
+        "fix bug",
+        "stubborn bug",
+        "defect",
+        "race condition",
+        "duplicate rows",
+        "duplicate records",
+        "intermittent failure",
+        "flaky",
+        "crashing",
+        "broken save",
+        "why does this fail",
+        "diagnose"
+      ],
+      "avoid": [
+        "performance bottleneck",
+        "security audit",
+        "redesign"
+      ],
+      "chain_triggers": [
+        "diagnose bug",
+        "debug failure",
+        "fix race condition"
+      ],
+      "stage_group": "eng-debug"
+    },
+    "deliverable": "A causal explanation, patch, regression check and one remaining alternative if evidence is incomplete.",
+    "check": "If an untestable revision borders the apparent change, report the candidate range and a way to narrow it.",
+    "source": {
+      "label": "Git's bisect documentation",
+      "url": "https://git-scm.com/docs/git-bisect"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "diagnosing-bugs",
+      "specialist_skills": [
+        "codebase-memory",
+        "tdd"
+      ],
+      "mcps": [
+        "codebase-memory"
+      ],
+      "clis": [
+        "rg",
+        "git",
+        "node"
+      ],
+      "verify_commands": [
+        "Add failing regression test before patching, then re-run full affected suite"
+      ]
+    }
+  },
+  {
+    "id": "migration",
+    "title": "Migrate a shared contract",
+    "category": "Software engineering",
+    "path": "prompts/software-engineering/migration.md",
+    "inputs": "Current contract, desired change, consumers and deployment constraints",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "engineering",
+      "migration",
+      "schema",
+      "contract",
+      "database",
+      "api-versioning"
+    ],
+    "intent": {
+      "triggers": [
+        "migration",
+        "migrate schema",
+        "database migration",
+        "shared contract",
+        "breaking api change",
+        "backfill",
+        "rename column",
+        "migrate table"
+      ],
+      "avoid": [
+        "refactor internal"
+      ],
+      "chain_triggers": [
+        "migrate schema",
+        "database migration",
+        "schema migration",
+        "contract migration"
+      ],
+      "stage_group": "eng-migrate"
+    },
+    "deliverable": "A staged migration, representative code or queries, compatibility matrix and rollback runbook.",
+    "check": "Name one consumer that survives application deployment, such as a running worker, cached schema, database view or replica.",
+    "source": {
+      "label": "GitLab's guide to migrations without downtime",
+      "url": "https://docs.gitlab.com/development/database/avoiding_downtime_in_migrations/"
+    },
+    "bridge": {
+      "tier": 3,
+      "lead_skill": "blast-radius",
+      "specialist_skills": [
+        "codebase-memory",
+        "security-review"
+      ],
+      "mcps": [
+        "codebase-memory"
+      ],
+      "clis": [
+        "rg",
+        "sg",
+        "git"
+      ],
+      "verify_commands": [
+        "Verify non-destructive forward + rollback migration path on fixture DB"
+      ]
+    }
+  },
+  {
+    "id": "refactor",
+    "title": "Refactor without changing behavior",
+    "category": "Software engineering",
+    "path": "prompts/software-engineering/refactor.md",
+    "inputs": "Code, public contract and maintenance problem",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "engineering",
+      "refactor",
+      "cleanup",
+      "decouple",
+      "maintainability"
+    ],
+    "intent": {
+      "triggers": [
+        "refactor",
+        "clean up code",
+        "simplify module",
+        "decouple",
+        "without changing behavior",
+        "reduce tech debt"
+      ],
+      "avoid": [
+        "new feature",
+        "migration",
+        "debug"
+      ],
+      "chain_triggers": [
+        "refactor module",
+        "clean up architecture"
+      ],
+      "stage_group": "eng-refactor"
+    },
+    "deliverable": "A reviewable patch grouped by intent, regression evidence and the trade-off still present.",
+    "check": "Move one caller behind the proposed boundary while the old implementation remains available. Give a fixture where both paths agree and a counterexample where a caller intentionally differs.",
+    "source": {
+      "label": "Martin Fowler's Branch by Abstraction",
+      "url": "https://martinfowler.com/bliki/BranchByAbstraction.html"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "ponytail",
+      "specialist_skills": [
+        "blast-radius",
+        "tdd"
+      ],
+      "mcps": [
+        "codebase-memory"
+      ],
+      "clis": [
+        "rg",
+        "sg",
+        "git"
+      ],
+      "verify_commands": [
+        "Run characterization tests before and after each small step"
+      ]
+    }
+  },
+  {
+    "id": "performance",
+    "title": "Find a real performance bottleneck",
+    "category": "Software engineering",
+    "path": "prompts/software-engineering/performance.md",
+    "inputs": "Slow task, workload, target environment and existing metrics",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "engineering",
+      "performance",
+      "latency",
+      "profiling",
+      "bottleneck",
+      "benchmark",
+      "nps"
+    ],
+    "intent": {
+      "triggers": [
+        "performance",
+        "bottleneck",
+        "slow query",
+        "high latency",
+        "cpu spike",
+        "memory leak",
+        "profile",
+        "optimize speed",
+        "benchmark"
+      ],
+      "avoid": [
+        "debug logic bug"
+      ],
+      "chain_triggers": [
+        "profile performance",
+        "find bottleneck",
+        "benchmark latency"
+      ],
+      "stage_group": "eng-perf"
+    },
+    "deliverable": "A before/after record, focused change, limitations and a revert criterion.",
+    "check": "Match build mode, runtime, hardware, power settings and instrumentation across samples. Use a profiler to locate work, then repeat the comparison outside the debugger in a representative build.",
+    "source": {
+      "label": "BenchmarkDotNet good practices",
+      "url": "https://benchmarkdotnet.org/articles/guides/good-practices.html"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "diagnosing-bugs",
+      "specialist_skills": [
+        "codebase-memory"
+      ],
+      "mcps": [
+        "codebase-memory"
+      ],
+      "clis": [
+        "rg",
+        "node",
+        "cargo"
+      ],
+      "verify_commands": [
+        "Record matched before/after benchmark numbers on identical workload"
+      ]
+    }
+  },
+  {
+    "id": "code-review",
+    "title": "Review a proposed change",
+    "category": "Software engineering",
+    "path": "prompts/software-engineering/code-review.md",
+    "inputs": "Diff, intended behavior and constraints",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "engineering",
+      "code-review",
+      "pr-review",
+      "diff",
+      "pull-request"
+    ],
+    "intent": {
+      "triggers": [
+        "code review",
+        "review pr",
+        "review pull request",
+        "review this diff",
+        "review my changes",
+        "audit branch"
+      ],
+      "avoid": [
+        "visual review",
+        "screenshot"
+      ],
+      "chain_triggers": [
+        "code review",
+        "review diff",
+        "review pull request"
+      ],
+      "stage_group": "eng-review"
+    },
+    "deliverable": "A severity-ordered review, test gaps and a concise merge recommendation with conditions.",
+    "check": "Review the most consequential new test as carefully as the implementation. Describe a plausible broken change that its assertion must reject. Check whether the expected value comes from the same function under review, whether the fixture reaches the changed branch and whether an existing guard defeats your concern.",
+    "source": {
+      "label": "Google's engineering review guidance",
+      "url": "https://google.github.io/eng-practices/review/reviewer/looking-for.html"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "code-review",
+      "specialist_skills": [
+        "blast-radius",
+        "ponytail"
+      ],
+      "mcps": [
+        "codebase-memory"
+      ],
+      "clis": [
+        "git",
+        "gh",
+        "rg"
+      ],
+      "verify_commands": [
+        "Run git diff against base branch and verify test coverage of changed seams"
+      ]
+    }
+  },
+  {
+    "id": "test-plan",
+    "title": "Design tests that catch regressions",
+    "category": "Software engineering",
+    "path": "prompts/software-engineering/test-plan.md",
+    "inputs": "Feature contract, risk tolerance and current suite",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "engineering",
+      "testing",
+      "tdd",
+      "regression",
+      "unit-tests",
+      "integration-tests"
+    ],
+    "intent": {
+      "triggers": [
+        "test plan",
+        "design tests",
+        "regression tests",
+        "write unit tests",
+        "integration tests",
+        "test coverage",
+        "e2e tests"
+      ],
+      "avoid": [
+        "usability test"
+      ],
+      "chain_triggers": [
+        "write regression tests",
+        "test plan",
+        "unit tests",
+        "integration tests",
+        "e2e tests"
+      ],
+      "stage_group": "eng-test"
+    },
+    "deliverable": "A risk-to-test matrix, executable examples and a small fast development subset.",
+    "check": "For each deliberately wrong behavior, distinguish a failure at the intended assertion from code never reached, code reached with a passing assertion, a timeout or a setup error.",
+    "source": {
+      "label": "Stryker's mutation test outcomes",
+      "url": "https://stryker-mutator.io/docs/mutation-testing-elements/mutant-states-and-metrics/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "tdd",
+      "specialist_skills": [
+        "codebase-memory"
+      ],
+      "mcps": [
+        "codebase-memory"
+      ],
+      "clis": [
+        "node",
+        "pytest",
+        "cargo"
+      ],
+      "verify_commands": [
+        "Confirm new tests fail on defect and pass on fix (0 tests != pass)"
+      ]
+    }
+  },
+  {
+    "id": "security",
+    "title": "Review application trust boundaries",
+    "category": "Software engineering",
+    "path": "prompts/software-engineering/security.md",
+    "inputs": "Authorized code, architecture, roles and sensitive data",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "engineering",
+      "security",
+      "auth",
+      "trust-boundaries",
+      "owasp",
+      "vulnerabilities"
+    ],
+    "intent": {
+      "triggers": [
+        "security review",
+        "trust boundaries",
+        "auth bypass",
+        "authorization",
+        "vulnerability",
+        "threat model",
+        "audit api security",
+        "pen test"
+      ],
+      "avoid": [
+        "seo",
+        "robots.txt",
+        "sitemap"
+      ],
+      "chain_triggers": [
+        "security audit",
+        "security review",
+        "trust boundaries",
+        "audit auth"
+      ],
+      "stage_group": "eng-security"
+    },
+    "deliverable": "A prioritized defensive report with evidence, mitigations and a regression test for each material issue.",
+    "check": "Make a matrix of role, resource relationship, operation and expected decision. Include the default when no rule matches.",
+    "source": {
+      "label": "OWASP Authorization Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+    },
+    "bridge": {
+      "tier": 3,
+      "lead_skill": "security-review",
+      "specialist_skills": [
+        "cloudflare-security-audit",
+        "blast-radius"
+      ],
+      "mcps": [
+        "codebase-memory"
+      ],
+      "clis": [
+        "cec",
+        "rg",
+        "sg"
+      ],
+      "verify_commands": [
+        "cec audit-secrets",
+        "Verify auth/tenant isolation on negative test cases"
+      ]
+    }
+  },
+  {
+    "id": "release",
+    "title": "Prepare a release decision",
+    "category": "Software engineering",
+    "path": "prompts/software-engineering/release.md",
+    "inputs": "Candidate revision, target, test evidence and rollback capabilities",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "engineering",
+      "release",
+      "rollout",
+      "rollback",
+      "deployment",
+      "go-no-go"
+    ],
+    "intent": {
+      "triggers": [
+        "release decision",
+        "release readiness",
+        "go no go",
+        "rollout plan",
+        "rollback plan",
+        "cut a release",
+        "ship release"
+      ],
+      "avoid": [
+        "seo",
+        "opengraph"
+      ],
+      "chain_triggers": [
+        "release readiness",
+        "rollout plan",
+        "rollback plan"
+      ],
+      "stage_group": "eng-release"
+    },
+    "deliverable": "A go, hold or conditional decision with blocking evidence, rollback steps and expected healthy signals.",
+    "check": "Define a bounded trial on paper with a comparison group, representative workload, affected resource, observation window, stop signal and safe recovery path.",
+    "source": {
+      "label": "Cloudflare's July 2019 incident report",
+      "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/"
+    },
+    "bridge": {
+      "tier": 3,
+      "lead_skill": "blast-radius",
+      "specialist_skills": [
+        "security-review",
+        "code-review"
+      ],
+      "mcps": [
+        "codebase-memory"
+      ],
+      "clis": [
+        "git",
+        "gh",
+        "cec"
+      ],
+      "verify_commands": [
+        "Verify rollback trigger, stop threshold, and clean CI green run"
+      ]
+    }
+  },
+  {
+    "id": "deep-research",
+    "title": "Investigate a consequential question",
+    "category": "Research and evidence",
+    "path": "prompts/research/deep-research.md",
+    "inputs": "Decision, location, time window and evidence standard",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "research",
+      "investigation",
+      "decision",
+      "evidence",
+      "primary-sources"
+    ],
+    "intent": {
+      "triggers": [
+        "deep research",
+        "investigate question",
+        "research a decision",
+        "evidence synthesis",
+        "thorough research"
+      ],
+      "avoid": [
+        "literature map",
+        "conflicting stats"
+      ],
+      "chain_triggers": [
+        "deep research",
+        "investigate evidence"
+      ],
+      "stage_group": "research"
+    },
+    "deliverable": "An answer first, a claim-to-source table, uncertainty and the evidence most likely to reverse the decision.",
+    "check": "For the source most likely to change the decision, check the publisher's record for corrections, withdrawals and later versions.",
+    "source": {
+      "label": "Crossref's Crossmark service",
+      "url": "https://www.crossref.org/services/crossmark/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "research",
+      "specialist_skills": [
+        "api-anything"
+      ],
+      "mcps": [
+        "context7"
+      ],
+      "clis": [
+        "rg"
+      ],
+      "verify_commands": [
+        "Verify primary sources and separate observed evidence from inference"
+      ]
+    }
+  },
+  {
+    "id": "literature",
+    "title": "Map a research field",
+    "category": "Research and evidence",
+    "path": "prompts/research/literature.md",
+    "inputs": "Research question, databases, timeframe and eligibility rules",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "research",
+      "literature",
+      "survey",
+      "academic",
+      "citations"
+    ],
+    "intent": {
+      "triggers": [
+        "literature review",
+        "map a research field",
+        "survey papers",
+        "related work",
+        "academic landscape"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "literature review",
+        "map research field"
+      ],
+      "stage_group": "research"
+    },
+    "deliverable": "A reproducible search log, evidence matrix, synthesis and ranked research questions.",
+    "check": "Keep a report ID and a separate study ID. For a preprint, conference paper and follow-up using the same cohort, show the evidence for linking or separating them.",
+    "source": {
+      "label": "Cochrane Handbook on collecting data",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "research",
+      "specialist_skills": [],
+      "mcps": [],
+      "clis": [
+        "rg"
+      ],
+      "verify_commands": [
+        "Check inclusion criteria and competing schools of thought"
+      ]
+    }
+  },
+  {
+    "id": "paper",
+    "title": "Read a difficult paper",
+    "category": "Research and evidence",
+    "path": "prompts/research/paper.md",
+    "inputs": "Paper, my background and the claim I need to understand",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "research",
+      "paper",
+      "pdf",
+      "academic",
+      "methodology"
+    ],
+    "intent": {
+      "triggers": [
+        "read a paper",
+        "difficult paper",
+        "break down paper",
+        "analyze research paper",
+        "critique paper"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "analyze paper",
+        "critique paper"
+      ],
+      "stage_group": "research"
+    },
+    "deliverable": "A layered explanation, a glossary and three diagnostic questions with answers.",
+    "check": "Pick the sentence that carries the paper's central conclusion. Recover the exact operational definition behind one result, including the question, intervention or scoring rule, comparator, sample and units.",
+    "source": {
+      "label": "Pew Research Center's survey wording experiment",
+      "url": "https://www.pewresearch.org/short-reads/2019/01/29/good-jobs-vs-jobs-survey-experiments-can-measure-the-effects-of-question-wording-and-more/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "research",
+      "specialist_skills": [
+        "teach"
+      ],
+      "mcps": [],
+      "clis": [
+        "python"
+      ],
+      "verify_commands": [
+        "Reconstruct claim, method, assumptions, and strongest limitation"
+      ]
+    }
+  },
+  {
+    "id": "conflict",
+    "title": "Resolve conflicting sources",
+    "category": "Research and evidence",
+    "path": "prompts/research/conflict.md",
+    "inputs": "Claims and available sources",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "research",
+      "conflict",
+      "contradiction",
+      "statistics",
+      "fact-check"
+    ],
+    "intent": {
+      "triggers": [
+        "conflicting sources",
+        "contradictory numbers",
+        "disagreeing reports",
+        "reconcile statistics",
+        "why do these studies disagree"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "resolve conflicting sources",
+        "reconcile contradictory data"
+      ],
+      "stage_group": "research"
+    },
+    "deliverable": "A reconciliation table, strongest supported conclusion and unresolved disagreements.",
+    "check": "Distinguish a difference between groups from a change over time. For two reported percentages show the percentage-point gap and explain whether the comparison is meaningful.",
+    "source": {
+      "label": "Pew Research Center on survey wording",
+      "url": "https://www.pewresearch.org/short-reads/2019/01/29/good-jobs-vs-jobs-survey-experiments-can-measure-the-effects-of-question-wording-and-more/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "research",
+      "specialist_skills": [],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Compare denominators, definitions, timeframes, and question wording"
+      ]
+    }
+  },
+  {
+    "id": "reproduce",
+    "title": "Reproduce a published result",
+    "category": "Research and evidence",
+    "path": "prompts/research/reproduce.md",
+    "inputs": "Paper, available code, data access and compute budget",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "research",
+      "reproduce",
+      "replication",
+      "experiment",
+      "benchmark"
+    ],
+    "intent": {
+      "triggers": [
+        "reproduce result",
+        "replicate paper",
+        "reproduce benchmark",
+        "replication check"
+      ],
+      "avoid": [
+        "debug"
+      ],
+      "chain_triggers": [
+        "reproduce published result",
+        "replicate benchmark"
+      ],
+      "stage_group": "research"
+    },
+    "deliverable": "A runnable plan or scripts, environment manifest and a discrepancy log.",
+    "check": "Separate finding the artifacts, running them successfully and independently confirming the result.",
+    "source": {
+      "label": "ACM's artifact review and badging policy",
+      "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "diagnosing-bugs",
+      "specialist_skills": [
+        "research"
+      ],
+      "mcps": [],
+      "clis": [
+        "python",
+        "uv",
+        "git"
+      ],
+      "verify_commands": [
+        "Pin seed, environment, data split, and exact delta vs published figure"
+      ]
+    }
+  },
+  {
+    "id": "dataset",
+    "title": "Audit a dataset before modeling",
+    "category": "Data and experiments",
+    "path": "prompts/data/dataset.md",
+    "inputs": "Schema, representative sample and intended decision",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "data",
+      "dataset",
+      "cleaning",
+      "leakage",
+      "audit",
+      "eda"
+    ],
+    "intent": {
+      "triggers": [
+        "audit dataset",
+        "inspect dataset",
+        "data quality",
+        "missing values",
+        "data leakage",
+        "before modeling"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "audit dataset",
+        "check data leakage"
+      ],
+      "stage_group": "data-audit"
+    },
+    "deliverable": "An audit summary, reproducible checks and a list of acceptable and unsupported uses.",
+    "check": "Change an extreme value only in a held-out fixture and rerun preparation. The fitted training parameters and training rows should remain unchanged.",
+    "source": {
+      "label": "Scikit-learn on common pitfalls",
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "ponytail",
+      "specialist_skills": [
+        "research"
+      ],
+      "mcps": [],
+      "clis": [
+        "python",
+        "uv"
+      ],
+      "verify_commands": [
+        "Check row counts, nulls, duplicates, leakage columns, and label balance"
+      ]
+    }
+  },
+  {
+    "id": "experiment",
+    "title": "Plan a fair comparison",
+    "category": "Data and experiments",
+    "path": "prompts/data/experiment.md",
+    "inputs": "Hypothesis, alternatives, resources and success threshold",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "data",
+      "experiment",
+      "ab-test",
+      "evaluation",
+      "statistics"
+    ],
+    "intent": {
+      "triggers": [
+        "plan experiment",
+        "fair comparison",
+        "a/b test",
+        "ab test",
+        "experimental design",
+        "control group"
+      ],
+      "avoid": [
+        "ai workflow eval"
+      ],
+      "chain_triggers": [
+        "design experiment",
+        "plan fair comparison"
+      ],
+      "stage_group": "data-exp"
+    },
+    "deliverable": "A preregistration-style plan, results table template and a decision rule.",
+    "check": "Before interpreting an effect, compare expected and observed group counts at assignment, exposure, logging and final analysis.",
+    "source": {
+      "label": "Microsoft Research on sample ratio mismatch",
+      "url": "https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "research",
+      "specialist_skills": [],
+      "mcps": [],
+      "clis": [
+        "python"
+      ],
+      "verify_commands": [
+        "Define primary metric, unit of randomization, and stop rule before running"
+      ]
+    }
+  },
+  {
+    "id": "chart",
+    "title": "Explain data visually",
+    "category": "Data and experiments",
+    "path": "prompts/data/chart.md",
+    "inputs": "Data, audience and key decision",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "data",
+      "chart",
+      "visualization",
+      "plot",
+      "graph",
+      "datavis"
+    ],
+    "intent": {
+      "triggers": [
+        "explain data visually",
+        "design a chart",
+        "data visualization",
+        "choose a chart",
+        "plot this data",
+        "make a chart"
+      ],
+      "avoid": [
+        "dashboard"
+      ],
+      "chain_triggers": [
+        "create chart",
+        "data visualization"
+      ],
+      "stage_group": "data-vis"
+    },
+    "deliverable": "A chart or reproducible specification with caption, accessible summary and caveats.",
+    "check": "Write a short identification and a fuller text alternative that gives the comparison, units, key values, uncertainty and any break in the scale.",
+    "source": {
+      "label": "W3C's worked examples for complex images",
+      "url": "https://www.w3.org/WAI/tutorials/images/complex/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "diagram-design",
+      "specialist_skills": [
+        "frontend-a11y"
+      ],
+      "mcps": [
+        "browseros-neo"
+      ],
+      "clis": [
+        "node"
+      ],
+      "verify_commands": [
+        "Verify axis baselines, units, colorblind legibility, and text takeaway"
+      ]
+    }
+  },
+  {
+    "id": "model",
+    "title": "Evaluate a predictive model",
+    "category": "Data and experiments",
+    "path": "prompts/data/model.md",
+    "inputs": "Prediction task, data split, deployment setting and error costs",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "data",
+      "ml",
+      "model-evaluation",
+      "metrics",
+      "confusion-matrix"
+    ],
+    "intent": {
+      "triggers": [
+        "evaluate model",
+        "predictive model",
+        "ml evaluation",
+        "precision recall",
+        "calibration",
+        "model error analysis"
+      ],
+      "avoid": [
+        "llm prompt"
+      ],
+      "chain_triggers": [
+        "evaluate predictive model",
+        "ml error analysis"
+      ],
+      "stage_group": "data-model"
+    },
+    "deliverable": "A reproducible evaluation procedure, comparison table and deployment conditions.",
+    "check": "Hold predicted scores fixed. On validation data compare the current decision rule, a plausible alternate threshold and the action-capacity limit.",
+    "source": {
+      "label": "Scikit-learn on decision thresholds",
+      "url": "https://scikit-learn.org/stable/modules/classification_threshold.html"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "ponytail",
+      "specialist_skills": [
+        "research"
+      ],
+      "mcps": [],
+      "clis": [
+        "python",
+        "uv"
+      ],
+      "verify_commands": [
+        "Compare against simple baseline and inspect worst-performing subgroup"
+      ]
+    }
+  },
+  {
+    "id": "spreadsheet",
+    "title": "Build an auditable spreadsheet",
+    "category": "Data and experiments",
+    "path": "prompts/data/spreadsheet.md",
+    "inputs": "Source columns, calculation rules, units and desired report",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "data",
+      "spreadsheet",
+      "excel",
+      "budget",
+      "formulas",
+      "finance"
+    ],
+    "intent": {
+      "triggers": [
+        "spreadsheet",
+        "budget sheet",
+        "excel formulas",
+        "financial model",
+        "auditable sheet",
+        "cashflow sheet"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "build spreadsheet",
+        "audit spreadsheet"
+      ],
+      "stage_group": "data-sheet"
+    },
+    "deliverable": "A workbook when supported or precise sheet layouts and formulas with a worked test case.",
+    "check": "Append a record beyond the original last row, insert a blank row and add a category with no spending.",
+    "source": {
+      "label": "Microsoft's guide to Excel table references",
+      "url": "https://support.microsoft.com/en-us/excel/using-structured-references-with-excel-tables"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "ponytail",
+      "specialist_skills": [],
+      "mcps": [],
+      "clis": [
+        "python"
+      ],
+      "verify_commands": [
+        "Verify reconciliation totals under commitment-to-paid transfer edge case"
+      ]
+    }
+  },
+  {
+    "id": "voice",
+    "title": "Edit without losing my voice",
+    "category": "Writing and documentation",
+    "path": "prompts/writing/voice.md",
+    "inputs": "Draft, audience, purpose and optional writing sample",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "writing",
+      "editing",
+      "voice",
+      "humanize",
+      "de-ai",
+      "essay"
+    ],
+    "intent": {
+      "triggers": [
+        "edit without losing voice",
+        "keep my voice",
+        "humanize writing",
+        "remove ai slop",
+        "tighten my draft",
+        "edit my essay"
+      ],
+      "avoid": [
+        "documentation",
+        "decision memo"
+      ],
+      "chain_triggers": [
+        "de-ai edit",
+        "tighten prose",
+        "humanize copy"
+      ],
+      "stage_group": "writing"
+    },
+    "deliverable": "A clean revision first, then up to three high-impact edits and any decisions only I can make.",
+    "check": "Scan the revision for a hidden change of responsibility. For every promise, request or deadline, compare who acts, what they do and how certain it is.",
+    "source": {
+      "label": "Google's style guide on active voice",
+      "url": "https://developers.google.com/style/voice"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "de-ai-writing",
+      "specialist_skills": [],
+      "mcps": [],
+      "clis": [
+        "python"
+      ],
+      "verify_commands": [
+        "Verify zero em-dashes, active voice, and preserved author idioms"
+      ]
+    }
+  },
+  {
+    "id": "brief",
+    "title": "Write a decision memo",
+    "category": "Writing and documentation",
+    "path": "prompts/writing/brief.md",
+    "inputs": "Decision, alternatives, evidence, deadline and reader",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "writing",
+      "memo",
+      "decision-memo",
+      "proposal",
+      "executive-brief"
+    ],
+    "intent": {
+      "triggers": [
+        "decision memo",
+        "write a memo",
+        "executive brief",
+        "one-page brief",
+        "recommendation memo"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "write decision memo",
+        "executive brief"
+      ],
+      "stage_group": "writing"
+    },
+    "deliverable": "A one-page memo with an explicit ask, rationale, risks and a fallback.",
+    "check": "Read the requested approval literally. If the decision maker signs today, what may someone do tomorrow and which funds or people are actually available? Separate permission to investigate, negotiate, spend and implement.",
+    "source": {
+      "label": "New Zealand Treasury guidance on Cabinet papers",
+      "url": "https://www.treasury.govt.nz/publications/guide/fiscal-golden-rules-cabinet-papers"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "de-ai-writing",
+      "specialist_skills": [
+        "intentional-document-design"
+      ],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Verify single explicit recommendation, trade-offs, and reversible next step"
+      ]
+    }
+  },
+  {
+    "id": "docs",
+    "title": "Write documentation someone can follow",
+    "category": "Writing and documentation",
+    "path": "prompts/writing/docs.md",
+    "inputs": "Tool or process, actual interface, audience and target outcome",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "writing",
+      "documentation",
+      "readme",
+      "guide",
+      "tutorial",
+      "runbook"
+    ],
+    "intent": {
+      "triggers": [
+        "write documentation",
+        "write docs",
+        "readme",
+        "setup guide",
+        "onboarding doc",
+        "runbook",
+        "how-to guide"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "write documentation",
+        "update readme",
+        "write setup guide"
+      ],
+      "stage_group": "writing"
+    },
+    "deliverable": "A quickstart, a troubleshooting table based on observable symptoms and a maintenance checklist.",
+    "check": "After the first consequential action, give an observable checkpoint before another command can mask a mistake.",
+    "source": {
+      "label": "Diátaxis on tutorials",
+      "url": "https://diataxis.fr/tutorials/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "de-ai-writing",
+      "specialist_skills": [
+        "intentional-document-design"
+      ],
+      "mcps": [],
+      "clis": [
+        "rg"
+      ],
+      "verify_commands": [
+        "Walk every command on a clean checkout or mark untested steps pending"
+      ]
+    }
+  },
+  {
+    "id": "career",
+    "title": "Build a credible project case study",
+    "category": "Writing and documentation",
+    "path": "prompts/writing/career.md",
+    "inputs": "Project artifacts, my role, audience and permission boundaries",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "writing",
+      "case-study",
+      "career",
+      "portfolio-writeup",
+      "resume"
+    ],
+    "intent": {
+      "triggers": [
+        "case study",
+        "project case study",
+        "portfolio writeup",
+        "career story",
+        "resume bullet"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "write case study",
+        "project writeup"
+      ],
+      "stage_group": "writing"
+    },
+    "deliverable": "A concise portfolio case study, a short interview version and an evidence checklist.",
+    "check": "Choose one approved piece of unfinished work and one final artifact. Explain the constraint or feedback that connects them, the decision I personally owned and the behavior a reader can see changed.",
+    "source": {
+      "label": "Nielsen Norman Group's UX portfolio research",
+      "url": "https://www.nngroup.com/articles/ux-design-portfolios/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "de-ai-writing",
+      "specialist_skills": [
+        "resume-maker"
+      ],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Separate personal decisions from team outcomes with concrete artifacts"
+      ]
+    }
+  },
+  {
+    "id": "teach",
+    "title": "Teach a difficult concept",
+    "category": "Learning and interviews",
+    "path": "prompts/learning/teach.md",
+    "inputs": "Topic, learning goal, available time and prior knowledge",
+    "slots": [
+      "brief"
+    ],
+    "mode": "interactive",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "learning",
+      "teach",
+      "tutor",
+      "concept",
+      "interactive"
+    ],
+    "intent": {
+      "triggers": [
+        "teach me",
+        "tutor me",
+        "help me understand",
+        "learn concept",
+        "explain deeply interactively"
+      ],
+      "avoid": [],
+      "chain_triggers": [],
+      "stage_group": "learning"
+    },
+    "deliverable": "A short interactive lesson ending with a transfer problem. Pause for my answer when interaction is possible.",
+    "check": "After I respond, separate how confident I sound from what I can demonstrate.",
+    "source": {
+      "label": "Deslauriers and colleagues' classroom experiment",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "teach",
+      "specialist_skills": [],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Pause at diagnostic question and test transfer on a fresh problem"
+      ]
+    }
+  },
+  {
+    "id": "study",
+    "title": "Build a study plan that adapts",
+    "category": "Learning and interviews",
+    "path": "prompts/learning/study.md",
+    "inputs": "Exam date, syllabus, past mistakes and realistic study windows",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "learning",
+      "study-plan",
+      "exam",
+      "schedule",
+      "practice"
+    ],
+    "intent": {
+      "triggers": [
+        "study plan",
+        "exam prep",
+        "learning roadmap",
+        "adaptive study schedule"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "build study plan"
+      ],
+      "stage_group": "learning"
+    },
+    "deliverable": "A dated schedule, a first practice set with separate answers and a weekly progress check.",
+    "check": "For a difficult topic, place a short closed-book attempt on a later day before any rereading.",
+    "source": {
+      "label": "The Learning Scientists on spaced practice",
+      "url": "https://www.learningscientists.org/blog/2016/7/21-1"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "teach",
+      "specialist_skills": [],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Anchor schedule to retrieval practice checks rather than passive reading"
+      ]
+    }
+  },
+  {
+    "id": "defense",
+    "title": "Rehearse an oral defense",
+    "category": "Learning and interviews",
+    "path": "prompts/learning/defense.md",
+    "inputs": "Abstract, methods, results, limitations and panel criteria",
+    "slots": [
+      "brief"
+    ],
+    "mode": "interactive",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "learning",
+      "defense",
+      "thesis",
+      "oral-defense",
+      "qa",
+      "interactive"
+    ],
+    "intent": {
+      "triggers": [
+        "oral defense",
+        "thesis defense",
+        "rehearse defense",
+        "mock defense",
+        "capstone defense"
+      ],
+      "avoid": [],
+      "chain_triggers": [],
+      "stage_group": "learning"
+    },
+    "deliverable": "Begin with the first question. After the rehearsal return a prioritized practice list and improved answer outlines.",
+    "check": "After an answer, identify whether its weakest link is the motivation, method, finding or claimed impact.",
+    "source": {
+      "label": "University of Queensland research presentation criteria",
+      "url": "https://threeminutethesis.uq.edu.au/resources/judging-criteria-and-panel"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "grilling",
+      "specialist_skills": [
+        "teach"
+      ],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Ask one probing question and wait for the user answer before following up"
+      ]
+    }
+  },
+  {
+    "id": "proposal",
+    "title": "Turn an idea into a feasible study",
+    "category": "Learning and interviews",
+    "path": "prompts/learning/proposal.md",
+    "inputs": "Question, access to participants or data, timeline and constraints",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "learning",
+      "proposal",
+      "capstone",
+      "research-proposal",
+      "thesis-plan"
+    ],
+    "intent": {
+      "triggers": [
+        "research proposal",
+        "feasible study",
+        "capstone proposal",
+        "thesis proposal",
+        "project proposal"
+      ],
+      "avoid": [
+        "product mvp"
+      ],
+      "chain_triggers": [
+        "write research proposal",
+        "study proposal"
+      ],
+      "stage_group": "plan"
+    },
+    "deliverable": "A proposal outline, feasibility risks and a first pilot with success criteria.",
+    "check": "Draft the headings of the results table you would need before collecting data. For each proposed column identify who enters the analysis, which observation supplies the value, what happens when it is missing and which conclusion it can support.",
+    "source": {
+      "label": "EQUATOR's STROBE reporting resources",
+      "url": "https://equator-network.org/reporting-guidelines/strobe/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "grilling",
+      "specialist_skills": [
+        "research"
+      ],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Verify scope fits timeline, available data, and concrete evaluation metric"
+      ]
+    }
+  },
+  {
+    "id": "interview",
+    "title": "Practice a role-specific interview",
+    "category": "Learning and interviews",
+    "path": "prompts/learning/interview.md",
+    "inputs": "Role description, experience, weak areas and time",
+    "slots": [
+      "brief"
+    ],
+    "mode": "interactive",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "learning",
+      "interview",
+      "mock-interview",
+      "coding-interview",
+      "interactive"
+    ],
+    "intent": {
+      "triggers": [
+        "practice interview",
+        "mock interview",
+        "role-specific interview",
+        "interview me",
+        "technical interview"
+      ],
+      "avoid": [],
+      "chain_triggers": [],
+      "stage_group": "learning"
+    },
+    "deliverable": "Begin with the first scenario, then provide targeted feedback after each response and a closing practice plan.",
+    "check": "For each scenario, choose one job-related competency and define what a weak, adequate and strong answer would demonstrate.",
+    "source": {
+      "label": "US Office of Personnel Management on structured interviews",
+      "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "grilling",
+      "specialist_skills": [],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Stop after one realistic question and adapt follow-up to the actual reply"
+      ]
+    }
+  },
+  {
+    "id": "discovery",
+    "title": "Test a product idea before building",
+    "category": "Product decisions and operations",
+    "path": "prompts/product/discovery.md",
+    "inputs": "Target user, current workaround, problem and constraints",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "product",
+      "discovery",
+      "validation",
+      "idea",
+      "assumptions"
+    ],
+    "intent": {
+      "triggers": [
+        "test product idea",
+        "validate idea",
+        "product discovery",
+        "before building",
+        "is this worth building",
+        "stress test idea"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "validate product idea",
+        "test assumptions first"
+      ],
+      "stage_group": "plan"
+    },
+    "deliverable": "A research script, evidence log and build, revise or stop criteria.",
+    "check": "Rehearse the script on paper before anyone is recruited. For the highest-risk assumption, give a neutral opener and different follow-ups for a recent incident, no incident and a vague recollection.",
+    "source": {
+      "label": "GOV.UK's in-depth interview guide",
+      "url": "https://www.gov.uk/service-manual/user-research/using-in-depth-interviews"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "grilling",
+      "specialist_skills": [
+        "research"
+      ],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Identify riskiest assumption and cheapest falsifiable test before coding"
+      ]
+    }
+  },
+  {
+    "id": "scope",
+    "title": "Cut a product down to a useful first release",
+    "category": "Product decisions and operations",
+    "path": "prompts/product/scope.md",
+    "inputs": "Outcome, capacity, constraints and feature wishlist",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "product",
+      "scope",
+      "mvp",
+      "planning",
+      "roadmap",
+      "cut-scope"
+    ],
+    "intent": {
+      "triggers": [
+        "cut scope",
+        "scope down",
+        "first release",
+        "plan mvp",
+        "plan this app",
+        "plan my app",
+        "plan this game",
+        "narrow scope",
+        "mvp plan"
+      ],
+      "avoid": [
+        "visual direction"
+      ],
+      "chain_triggers": [
+        "scope mvp",
+        "cut scope",
+        "plan first release"
+      ],
+      "stage_group": "plan"
+    },
+    "deliverable": "An ordered release backlog with acceptance criteria, exclusions and the first demonstrable slice.",
+    "check": "Write a time budget based on how much this outcome is worth to the team, then compare it with the evidence-based effort range.",
+    "source": {
+      "label": "Basecamp's Shape Up chapter on setting boundaries",
+      "url": "https://basecamp.com/shapeup/1.2-chapter-03"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "grilling",
+      "specialist_skills": [
+        "ponytail"
+      ],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Explicitly list non-goals and verify v1 delivers one complete user outcome"
+      ]
+    }
+  },
+  {
+    "id": "compare",
+    "title": "Choose between competing products",
+    "category": "Product decisions and operations",
+    "path": "prompts/product/compare.md",
+    "inputs": "Candidates, budget, use case and deal breakers",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "product",
+      "compare",
+      "vendor",
+      "tradeoffs",
+      "tool-selection"
+    ],
+    "intent": {
+      "triggers": [
+        "compare tools",
+        "choose between",
+        "competing products",
+        "vendor comparison",
+        "vs comparison",
+        "which framework should i pick"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "compare options",
+        "compare competing tools"
+      ],
+      "stage_group": "plan"
+    },
+    "deliverable": "A comparison table, conditional recommendation and short trial that could reverse it.",
+    "check": "Price a departure at the end of the trial and again after two years of growth. Include data extraction, reimplementation of integrations, retraining and any overlap in subscriptions.",
+    "source": {
+      "label": "GOV.UK on managing technical lock-in",
+      "url": "https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "research",
+      "specialist_skills": [],
+      "mcps": [
+        "context7"
+      ],
+      "clis": [],
+      "verify_commands": [
+        "Test decision against one weighted deal-breaker scenario"
+      ]
+    }
+  },
+  {
+    "id": "retro",
+    "title": "Run a blameless project retrospective",
+    "category": "Product decisions and operations",
+    "path": "prompts/product/retro.md",
+    "inputs": "Timeline, decisions, incidents and outcomes",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "product",
+      "retrospective",
+      "postmortem",
+      "incident",
+      "lessons"
+    ],
+    "intent": {
+      "triggers": [
+        "retrospective",
+        "postmortem",
+        "blameless retro",
+        "what went wrong",
+        "incident review",
+        "lessons learned"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "run retrospective",
+        "write postmortem"
+      ],
+      "stage_group": "ops-close"
+    },
+    "deliverable": "A timeline and one to three small experiments with suggested owners, leading indicators and review dates.",
+    "check": "Write down the objective event that should have prompted review, then check whether a person with the information available at the time could have recognized it.",
+    "source": {
+      "label": "Google SRE on postmortem culture",
+      "url": "https://sre.google/sre-book/postmortem-culture/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "post-incident-activity",
+      "specialist_skills": [
+        "hindsight"
+      ],
+      "mcps": [
+        "local-memory"
+      ],
+      "clis": [
+        "cec"
+      ],
+      "verify_commands": [
+        "cec pia log (if recurring failure class)",
+        "Assign owner and verification check per action"
+      ]
+    }
+  },
+  {
+    "id": "automation",
+    "title": "Automate a repeated process safely",
+    "category": "Product decisions and operations",
+    "path": "prompts/product/automation.md",
+    "inputs": "Current steps, inputs, boundaries, failure history and permitted tools",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "product",
+      "automation",
+      "workflow",
+      "cron",
+      "script",
+      "ops"
+    ],
+    "intent": {
+      "triggers": [
+        "automate process",
+        "automate repeated",
+        "workflow automation",
+        "scheduled automation",
+        "safe automation"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "automate workflow",
+        "build safe automation"
+      ],
+      "stage_group": "ops-auto"
+    },
+    "deliverable": "A workflow diagram in text, implementation or pseudocode, dry-run output and recovery instructions. Do not activate a schedule.",
+    "check": "Give each intended operation a stable identifier. In the dry run compare a duplicate delivery with a second legitimate request that happens to carry identical values.",
+    "source": {
+      "label": "AWS Builders' Library on safe retries",
+      "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "icm-architect",
+      "specialist_skills": [
+        "ponytail"
+      ],
+      "mcps": [],
+      "clis": [
+        "node",
+        "git"
+      ],
+      "verify_commands": [
+        "Verify dry-run mode, idempotency, and safe stop on partial failure"
+      ]
+    }
+  },
+  {
+    "id": "resume",
+    "title": "Resume interrupted work",
+    "category": "Product decisions and operations",
+    "path": "prompts/product/resume-work.md",
+    "inputs": "Last checkpoint, goal, artifacts and observed failure",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "product",
+      "resume",
+      "continue",
+      "interrupted",
+      "cold-start"
+    ],
+    "intent": {
+      "triggers": [
+        "resume work",
+        "resume interrupted",
+        "pick up where",
+        "continue session",
+        "cold start project"
+      ],
+      "avoid": [
+        "cv",
+        "ats resume"
+      ],
+      "chain_triggers": [],
+      "stage_group": "ops-start"
+    },
+    "deliverable": "A verified state summary, work completed within scope and a compact next checkpoint.",
+    "check": "If a key may have expired, do not use replay as a status check. Look for a durable receipt or destination record.",
+    "source": {
+      "label": "Stripe's API idempotency reference",
+      "url": "https://docs.stripe.com/api/idempotent_requests"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "local-memory",
+      "specialist_skills": [
+        "codebase-memory"
+      ],
+      "mcps": [
+        "local-memory",
+        "codebase-memory"
+      ],
+      "clis": [
+        "git",
+        "rg"
+      ],
+      "verify_commands": [
+        "Reconcile handoff notes against live git status and file state before acting"
+      ]
+    }
+  },
+  {
+    "id": "handoff",
+    "title": "Prepare a reliable project handoff",
+    "category": "Product decisions and operations",
+    "path": "prompts/product/handoff.md",
+    "inputs": "Project goal, files, decisions, status and next owner",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "product",
+      "handoff",
+      "transfer",
+      "session-close",
+      "continuity"
+    ],
+    "intent": {
+      "triggers": [
+        "project handoff",
+        "prepare handoff",
+        "hand off to",
+        "handoff notes",
+        "transfer project",
+        "session handoff"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "prepare handoff",
+        "write session handoff"
+      ],
+      "stage_group": "ops-close"
+    },
+    "deliverable": "A concise handoff document, verification commands and explicit unresolved decisions.",
+    "check": "Give the incoming owner the current decision, the next safe step, the one operation to avoid repeating and where proof of completion will appear.",
+    "source": {
+      "label": "Google SRE's incident management chapter",
+      "url": "https://sre.google/sre-book/managing-incidents/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "local-memory",
+      "specialist_skills": [
+        "de-ai-writing"
+      ],
+      "mcps": [
+        "local-memory"
+      ],
+      "clis": [
+        "git"
+      ],
+      "verify_commands": [
+        "Save durable session_handoff in local-memory and verify clean next-step command"
+      ]
+    }
+  },
+  {
+    "id": "identity",
+    "title": "Develop an original brand identity",
+    "category": "Creative production",
+    "path": "prompts/creative/identity.md",
+    "inputs": "Audience, positioning, name, usage contexts and exclusions",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "creative",
+      "brand-identity",
+      "logo",
+      "visual-system",
+      "positioning"
+    ],
+    "intent": {
+      "triggers": [
+        "brand identity",
+        "original brand",
+        "logo direction",
+        "visual identity",
+        "brand positioning"
+      ],
+      "avoid": [
+        "extract tokens"
+      ],
+      "chain_triggers": [
+        "brand identity",
+        "logo direction"
+      ],
+      "stage_group": "creative"
+    },
+    "deliverable": "Three concept sheets, a chosen direction and a reproducible starter specification.",
+    "check": "For each concept derive a clear-space unit from its own geometry. Show a valid placement and an intentionally cramped one on the smallest real application.",
+    "source": {
+      "label": "NASA's brand standards",
+      "url": "https://www.nasa.gov/nasa-brand-center/brand-guidelines/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "logo-design",
+      "specialist_skills": [
+        "frontend-design"
+      ],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Check mark legibility at 16-32px monochrome and full color"
+      ]
+    }
+  },
+  {
+    "id": "slides",
+    "title": "Build a presentation around a decision",
+    "category": "Creative production",
+    "path": "prompts/creative/slides.md",
+    "inputs": "Source material, audience, decision and speaking time",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "creative",
+      "slides",
+      "presentation",
+      "deck",
+      "pitch"
+    ],
+    "intent": {
+      "triggers": [
+        "presentation",
+        "slide deck",
+        "build slides",
+        "pitch deck",
+        "decision deck"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "build presentation",
+        "slide deck"
+      ],
+      "stage_group": "creative"
+    },
+    "deliverable": "An editable deck when supported, otherwise a complete slide script with layouts, visuals, notes and source mapping.",
+    "check": "Rehearse the most important chart with the screen turned away. Say the comparison, units, caveat and decision in words.",
+    "source": {
+      "label": "W3C's accessible presentations checklist",
+      "url": "https://www.w3.org/WAI/teach-advocate/accessible-presentations/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "intentional-document-design",
+      "specialist_skills": [
+        "de-ai-writing"
+      ],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Verify every slide headline states a claim rather than a topic label"
+      ]
+    }
+  },
+  {
+    "id": "storyboard",
+    "title": "Storyboard an original short animation",
+    "category": "Creative production",
+    "path": "prompts/creative/storyboard.md",
+    "inputs": "Subject, message, running time, format and available assets",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "creative",
+      "storyboard",
+      "animation",
+      "video",
+      "promo",
+      "scenes"
+    ],
+    "intent": {
+      "triggers": [
+        "storyboard",
+        "short animation",
+        "launch video",
+        "scene breakdown",
+        "promo film"
+      ],
+      "avoid": [
+        "ui transition"
+      ],
+      "chain_triggers": [
+        "storyboard video",
+        "scene breakdown"
+      ],
+      "stage_group": "creative"
+    },
+    "deliverable": "A timed shot list, asset checklist, rough animatic plan and one scene ready to prototype.",
+    "check": "Reconcile the timeline in frames. Use inclusive starts and exclusive ends. For two consecutive 48-frame shots with a 12-frame overlap, the combined interval is 84 frames.",
+    "source": {
+      "label": "Blender's cross-transition documentation",
+      "url": "https://docs.blender.org/manual/en/latest/video_editing/edit/montage/strips/transitions/cross.html"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "bang-motion",
+      "specialist_skills": [
+        "motion-graphics"
+      ],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Check shot-to-shot visual continuity, pacing timing, and voiceover beat"
+      ]
+    }
+  },
+  {
+    "id": "game",
+    "title": "Prototype a distinctive playable loop",
+    "category": "Creative production",
+    "path": "prompts/creative/game.md",
+    "inputs": "Player fantasy, input device, session length and constraints",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "creative",
+      "game",
+      "playable-loop",
+      "prototype",
+      "mechanics",
+      "roblox"
+    ],
+    "intent": {
+      "triggers": [
+        "playable loop",
+        "game prototype",
+        "game mechanic",
+        "core loop",
+        "prototype a game",
+        "roblox game loop"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "prototype game loop",
+        "core playable loop"
+      ],
+      "stage_group": "creative"
+    },
+    "deliverable": "A runnable prototype or complete minimal source with controls, a playtest script and the next balancing experiment.",
+    "check": "Set a maximum amount of simulation work for one render and explain what happens to excess elapsed time.",
+    "source": {
+      "label": "Glenn Fiedler on simulation time steps",
+      "url": "https://gafferongames.com/post/fix_your_timestep/"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "prototype",
+      "specialist_skills": [
+        "cook"
+      ],
+      "mcps": [],
+      "clis": [
+        "node"
+      ],
+      "verify_commands": [
+        "Verify one playable 60-second loop with clear feedback and win/fail state"
+      ]
+    }
+  },
+  {
+    "id": "prompt",
+    "title": "Improve a prompt against its actual goal",
+    "category": "AI prompts and evaluation",
+    "path": "prompts/ai-workflows/prompt.md",
+    "inputs": "Original prompt, intended output, limits and one disappointing result",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "ai-workflows",
+      "prompt-engineering",
+      "rewrite-prompt",
+      "system-prompt"
+    ],
+    "intent": {
+      "triggers": [
+        "improve a prompt",
+        "rewrite my prompt",
+        "fix this prompt",
+        "prompt engineering",
+        "system prompt"
+      ],
+      "avoid": [
+        "evaluate pipeline"
+      ],
+      "chain_triggers": [
+        "improve prompt",
+        "rewrite prompt"
+      ],
+      "stage_group": "ai-prompt"
+    },
+    "deliverable": "One standalone copyable prompt and a concise explanation of the most consequential edits.",
+    "check": "If an example is useful, pair a normal input with a contrasting boundary case that changes what the assistant should do.",
+    "source": {
+      "label": "OpenAI's guide to prompt engineering",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "writing-for-agents",
+      "specialist_skills": [
+        "de-ai-writing"
+      ],
+      "mcps": [],
+      "clis": [],
+      "verify_commands": [
+        "Test rewritten prompt against 3 contrasting cases including missing-evidence case"
+      ]
+    }
+  },
+  {
+    "id": "evaluation",
+    "title": "Evaluate an AI workflow fairly",
+    "category": "AI prompts and evaluation",
+    "path": "prompts/ai-workflows/evaluation.md",
+    "inputs": "Two approaches, representative tasks, tool access and constraints",
+    "slots": [
+      "brief"
+    ],
+    "mode": "task",
+    "origin": "adapted-promptwicket",
+    "tags": [
+      "ai-workflows",
+      "evaluation",
+      "benchmark",
+      "evals",
+      "llm-eval",
+      "rubric"
+    ],
+    "intent": {
+      "triggers": [
+        "evaluate ai workflow",
+        "llm eval",
+        "benchmark prompts",
+        "agent evaluation",
+        "eval harness",
+        "fair evaluation"
+      ],
+      "avoid": [],
+      "chain_triggers": [
+        "evaluate ai workflow",
+        "run eval benchmark"
+      ],
+      "stage_group": "ai-eval"
+    },
+    "deliverable": "A reusable evaluation sheet and decision rule. With observations, return a supported verdict and limitations.",
+    "check": "For an important paired comparison, hide the labels and judge it again with the order reversed.",
+    "source": {
+      "label": "OpenAI's evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+    },
+    "bridge": {
+      "tier": 2,
+      "lead_skill": "agent-architecture-audit",
+      "specialist_skills": [
+        "writing-for-agents"
+      ],
+      "mcps": [],
+      "clis": [
+        "cec",
+        "node"
+      ],
+      "verify_commands": [
+        "Separate dev and holdout sets and score with deterministic rubric"
+      ]
+    }
+  }
+]

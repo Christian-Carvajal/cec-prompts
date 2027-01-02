@@ -1,0 +1,10 @@
+# Private local-first prompt overlay (never committed)
+local/
+*.local.json
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
+*.tmp.*
